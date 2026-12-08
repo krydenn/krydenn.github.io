@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_sync": "2026-12-08T03:50:16Z",
+  "last_sync": "2026-12-08T03:51:04Z",
   "albums": {
     "flat_0005a260": {
       "artist": "Irvin",
@@ -3814,6 +3814,20 @@
       "cover": "assets/covers/flat_50a623eb.jpg",
       "source": "itunes",
       "updated_at": "2026-12-08T03:50:15Z"
+    },
+    "flat_ef02fa94": {
+      "artist": "Jay Wheeler",
+      "album": "Jay Wheeler",
+      "cover": "assets/covers/flat_ef02fa94.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:51:02Z"
+    },
+    "flat_1fe312d1": {
+      "artist": "Bulin 47",
+      "album": "Bulin 47",
+      "cover": "assets/covers/flat_1fe312d1.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:51:03Z"
     }
   },
   "lyrics": {
