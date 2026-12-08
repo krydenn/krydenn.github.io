@@ -1,71 +1,7 @@
 {
   "version": 1,
-  "last_sync": "2026-12-07T14:22:06Z",
+  "last_sync": "2026-12-08T03:50:16Z",
   "albums": {
-    "1IuPUpDgh00639VoxDRDbWl1LoCbYaBq8": {
-      "artist": "Playlists",
-      "album": "fp 26",
-      "cover": "assets/covers/1IuPUpDgh00639VoxDRDbWl1LoCbYaBq8.jpg",
-      "tracks": 54,
-      "source": "none",
-      "updated_at": "2026-12-07T13:52:38Z"
-    },
-    "1PhHFHaeLO1yQPds5wflktVIyIAe_RGT9": {
-      "artist": "Playlists",
-      "album": "c l o c ƙ w i s e",
-      "cover": "assets/covers/1PhHFHaeLO1yQPds5wflktVIyIAe_RGT9.jpg",
-      "tracks": 224,
-      "source": "none",
-      "updated_at": "2026-12-07T13:52:38Z"
-    },
-    "1UfPc1zmWpk5SvsBzSDMmIJl-vpjcpWDK": {
-      "artist": "Playlists",
-      "album": "c o u n t e r c l o c ƙ ⱳ i s e",
-      "cover": "assets/covers/1UfPc1zmWpk5SvsBzSDMmIJl-vpjcpWDK.jpg",
-      "tracks": 393,
-      "source": "none",
-      "updated_at": "2026-12-07T14:22:06Z"
-    },
-    "1ZTZG1u2Fk69rjdW_t1dPlP1gVUrgOyRz": {
-      "artist": "Playlists",
-      "album": "Juan Baladas",
-      "cover": "assets/covers/1ZTZG1u2Fk69rjdW_t1dPlP1gVUrgOyRz.jpg",
-      "tracks": 2,
-      "source": "none",
-      "updated_at": "2026-12-07T13:52:38Z"
-    },
-    "1gOniuAfTM9bs23xbwPFh9aFqIEPKHOBd": {
-      "artist": "Playlists",
-      "album": "COCOTEO FM - GTA 6 RADIO",
-      "cover": "assets/covers/1gOniuAfTM9bs23xbwPFh9aFqIEPKHOBd.jpg",
-      "tracks": 31,
-      "source": "none",
-      "updated_at": "2026-12-07T13:52:38Z"
-    },
-    "1nzKildHq0qtdpzyDd5iZ12ahZsCzk9MZ": {
-      "artist": "Playlists",
-      "album": "2010s Mix",
-      "cover": "assets/covers/1nzKildHq0qtdpzyDd5iZ12ahZsCzk9MZ.jpg",
-      "tracks": 46,
-      "source": "none",
-      "updated_at": "2026-12-07T13:52:38Z"
-    },
-    "1w2y4ZaOLftVEKsw1gPNAkRBZYdmxPsN_": {
-      "artist": "Playlists",
-      "album": "Top 50 - Dominican Republic",
-      "cover": "assets/covers/1w2y4ZaOLftVEKsw1gPNAkRBZYdmxPsN_.jpg",
-      "tracks": 44,
-      "source": "none",
-      "updated_at": "2026-12-07T13:52:38Z"
-    },
-    "1xmzgF37bRyPqXAaae9Kem2JOG0EQ9CKk": {
-      "artist": "Playlists",
-      "album": "#IMWAYTOGEEKED - w",
-      "cover": "assets/covers/1xmzgF37bRyPqXAaae9Kem2JOG0EQ9CKk.jpg",
-      "tracks": 51,
-      "source": "none",
-      "updated_at": "2026-12-07T13:52:38Z"
-    },
     "flat_0005a260": {
       "artist": "Irvin",
       "album": "Irvin",
@@ -2954,6 +2890,930 @@
       "virtual": true,
       "source": "itunes",
       "updated_at": "2026-12-01T15:43:53Z"
+    },
+    "flat_7d0e99e1": {
+      "artist": "DJ Drama",
+      "album": "DJ Drama",
+      "cover": "assets/covers/flat_7d0e99e1.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:11Z"
+    },
+    "flat_9cc6a91b": {
+      "artist": "Ty Dolla $ign",
+      "album": "Ty Dolla $ign",
+      "cover": "assets/covers/flat_9cc6a91b.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:12Z"
+    },
+    "flat_f68d8657": {
+      "artist": "Offset",
+      "album": "Offset",
+      "cover": "assets/covers/flat_f68d8657.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:13Z"
+    },
+    "flat_0ca8fdc1": {
+      "artist": "Lil Yachty",
+      "album": "Lil Yachty",
+      "cover": "assets/covers/flat_0ca8fdc1.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:14Z"
+    },
+    "flat_f2107756": {
+      "artist": "21 Savage",
+      "album": "21 Savage",
+      "cover": "assets/covers/flat_f2107756.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:15Z"
+    },
+    "flat_9dfb07a5": {
+      "artist": "Playboi Carti",
+      "album": "Playboi Carti",
+      "cover": "assets/covers/flat_9dfb07a5.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:16Z"
+    },
+    "flat_6b104bed": {
+      "artist": "Migos",
+      "album": "Migos",
+      "cover": "assets/covers/flat_6b104bed.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:17Z"
+    },
+    "flat_0b4d3bb0": {
+      "artist": "Young Thug",
+      "album": "Young Thug",
+      "cover": "assets/covers/flat_0b4d3bb0.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:18Z"
+    },
+    "flat_774b96f6": {
+      "artist": "A$AP Mob",
+      "album": "A$AP Mob",
+      "cover": "assets/covers/flat_774b96f6.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:20Z"
+    },
+    "flat_c19860d8": {
+      "artist": "Quality Control",
+      "album": "Quality Control",
+      "cover": "assets/covers/flat_c19860d8.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:21Z"
+    },
+    "flat_77622e2b": {
+      "artist": "Lil Baby",
+      "album": "Lil Baby",
+      "cover": "assets/covers/flat_77622e2b.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:22Z"
+    },
+    "flat_31c77439": {
+      "artist": "Young Stoner Life",
+      "album": "Young Stoner Life",
+      "cover": "assets/covers/flat_31c77439.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:23Z"
+    },
+    "flat_873b306f": {
+      "artist": "Metro Boomin",
+      "album": "Metro Boomin",
+      "cover": "assets/covers/flat_873b306f.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:24Z"
+    },
+    "flat_8f496f05": {
+      "artist": "Charlie Puth",
+      "album": "Charlie Puth",
+      "cover": "assets/covers/flat_8f496f05.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:25Z"
+    },
+    "flat_f92cc79c": {
+      "artist": "Imagine Dragons",
+      "album": "Imagine Dragons",
+      "cover": "assets/covers/flat_f92cc79c.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:26Z"
+    },
+    "flat_39dbf258": {
+      "artist": "Whiskey Myers",
+      "album": "Whiskey Myers",
+      "cover": "assets/covers/flat_39dbf258.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:27Z"
+    },
+    "flat_2b7596f3": {
+      "artist": "Lana Del Rey",
+      "album": "Lana Del Rey",
+      "cover": "assets/covers/flat_2b7596f3.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:28Z"
+    },
+    "flat_5c310b54": {
+      "artist": "OneRepublic",
+      "album": "OneRepublic",
+      "cover": "assets/covers/flat_5c310b54.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:29Z"
+    },
+    "flat_4dd14e04": {
+      "artist": "Pitbull",
+      "album": "Pitbull",
+      "cover": "assets/covers/flat_4dd14e04.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:30Z"
+    },
+    "flat_e7ebc7c8": {
+      "artist": "P!nk",
+      "album": "P!nk",
+      "cover": "assets/covers/flat_e7ebc7c8.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:31Z"
+    },
+    "flat_7791389b": {
+      "artist": "Sean Paul",
+      "album": "Sean Paul",
+      "cover": "assets/covers/flat_7791389b.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:33Z"
+    },
+    "flat_93a702e1": {
+      "artist": "J. Cole",
+      "album": "J. Cole",
+      "cover": "assets/covers/flat_93a702e1.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:34Z"
+    },
+    "flat_a9c300b5": {
+      "artist": "Jennifer Lopez",
+      "album": "Jennifer Lopez",
+      "cover": "assets/covers/flat_a9c300b5.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:35Z"
+    },
+    "flat_90373e60": {
+      "artist": "Calvin Harris",
+      "album": "Calvin Harris",
+      "cover": "assets/covers/flat_90373e60.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:36Z"
+    },
+    "flat_c677916f": {
+      "artist": "Ed Sheeran",
+      "album": "Ed Sheeran",
+      "cover": "assets/covers/flat_c677916f.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:37Z"
+    },
+    "flat_ce2fc39e": {
+      "artist": "Lewis Capaldi",
+      "album": "Lewis Capaldi",
+      "cover": "assets/covers/flat_ce2fc39e.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:38Z"
+    },
+    "flat_550cdd61": {
+      "artist": "Lord Huron",
+      "album": "Lord Huron",
+      "cover": "assets/covers/flat_550cdd61.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:39Z"
+    },
+    "flat_c8e988e5": {
+      "artist": "Shawn Mendes",
+      "album": "Shawn Mendes",
+      "cover": "assets/covers/flat_c8e988e5.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:40Z"
+    },
+    "flat_4246f7bf": {
+      "artist": "heygwuapo",
+      "album": "heygwuapo",
+      "cover": "assets/covers/flat_4246f7bf.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:41Z"
+    },
+    "flat_3c6d3a77": {
+      "artist": "F3miii",
+      "album": "F3miii",
+      "cover": "assets/covers/flat_3c6d3a77.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:42Z"
+    },
+    "flat_a53595b5": {
+      "artist": "Chris Rainbow",
+      "album": "Chris Rainbow",
+      "cover": "assets/covers/flat_a53595b5.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:44Z"
+    },
+    "flat_d16c5d80": {
+      "artist": "Doja Cat",
+      "album": "Doja Cat",
+      "cover": "assets/covers/flat_d16c5d80.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:45Z"
+    },
+    "flat_e5d7f92b": {
+      "artist": "Zach Templar",
+      "album": "Zach Templar",
+      "cover": "assets/covers/flat_e5d7f92b.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:46Z"
+    },
+    "flat_fa3abd4c": {
+      "artist": "Pino",
+      "album": "Pino",
+      "cover": "assets/covers/flat_fa3abd4c.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:47Z"
+    },
+    "flat_5928974e": {
+      "artist": "SAILORR",
+      "album": "SAILORR",
+      "cover": "assets/covers/flat_5928974e.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:48Z"
+    },
+    "flat_b420f1c6": {
+      "artist": "pryme!",
+      "album": "pryme!",
+      "cover": "assets/covers/flat_b420f1c6.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:49Z"
+    },
+    "flat_f49cdaf0": {
+      "artist": "sosocamo",
+      "album": "sosocamo",
+      "cover": "assets/covers/flat_f49cdaf0.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:50Z"
+    },
+    "flat_ed260c4e": {
+      "artist": "A$AP Ferg",
+      "album": "A$AP Ferg",
+      "cover": "assets/covers/flat_ed260c4e.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:51Z"
+    },
+    "flat_592a2e76": {
+      "artist": "sincerely Lue",
+      "album": "sincerely Lue",
+      "cover": "assets/covers/flat_592a2e76.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:53Z"
+    },
+    "flat_219448d9": {
+      "artist": "Yebba",
+      "album": "Yebba",
+      "cover": "assets/covers/flat_219448d9.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:54Z"
+    },
+    "flat_c3664ff1": {
+      "artist": "Fat Papi",
+      "album": "Fat Papi",
+      "cover": "assets/covers/flat_c3664ff1.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:55Z"
+    },
+    "flat_ca65fa6b": {
+      "artist": "DC THE DON",
+      "album": "DC THE DON",
+      "cover": "assets/covers/flat_ca65fa6b.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:56Z"
+    },
+    "flat_67d8e4b6": {
+      "artist": "Clairo",
+      "album": "Clairo",
+      "cover": "assets/covers/flat_67d8e4b6.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:57Z"
+    },
+    "flat_09e0eab6": {
+      "artist": "Madonna",
+      "album": "Madonna",
+      "cover": "assets/covers/flat_09e0eab6.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:47:58Z"
+    },
+    "flat_8c1bca4d": {
+      "artist": "Black Eyed Peas",
+      "album": "Black Eyed Peas",
+      "cover": "assets/covers/flat_8c1bca4d.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:00Z"
+    },
+    "flat_ad933963": {
+      "artist": "Sonder",
+      "album": "Sonder",
+      "cover": "assets/covers/flat_ad933963.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:01Z"
+    },
+    "flat_25ec5230": {
+      "artist": "Wale the Sage",
+      "album": "Wale the Sage",
+      "cover": "assets/covers/flat_25ec5230.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:02Z"
+    },
+    "flat_d96658b5": {
+      "artist": "John Newman",
+      "album": "John Newman",
+      "cover": "assets/covers/flat_d96658b5.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:03Z"
+    },
+    "flat_8afd9194": {
+      "artist": "Rochelle Jordan",
+      "album": "Rochelle Jordan",
+      "cover": "assets/covers/flat_8afd9194.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:04Z"
+    },
+    "flat_ed4bffe7": {
+      "artist": "Tems",
+      "album": "Tems",
+      "cover": "assets/covers/flat_ed4bffe7.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:05Z"
+    },
+    "flat_3b77b154": {
+      "artist": "Ginuwine",
+      "album": "Ginuwine",
+      "cover": "assets/covers/flat_3b77b154.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:06Z"
+    },
+    "flat_75057012": {
+      "artist": "Férina",
+      "album": "Férina",
+      "cover": "assets/covers/flat_75057012.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:07Z"
+    },
+    "flat_ebc76010": {
+      "artist": "Cochise",
+      "album": "Cochise",
+      "cover": "assets/covers/flat_ebc76010.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:08Z"
+    },
+    "flat_01babe83": {
+      "artist": "Foster The People",
+      "album": "Foster The People",
+      "cover": "assets/covers/flat_01babe83.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:10Z"
+    },
+    "flat_d42470c8": {
+      "artist": "Jack Murnin",
+      "album": "Jack Murnin",
+      "cover": "assets/covers/flat_d42470c8.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:11Z"
+    },
+    "flat_f249c92f": {
+      "artist": "TENN",
+      "album": "TENN",
+      "cover": "assets/covers/flat_f249c92f.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:12Z"
+    },
+    "flat_2fa11523": {
+      "artist": "Capital Cities",
+      "album": "Capital Cities",
+      "cover": "assets/covers/flat_2fa11523.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:13Z"
+    },
+    "flat_4025526e": {
+      "artist": "Avenoir",
+      "album": "Avenoir",
+      "cover": "assets/covers/flat_4025526e.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:14Z"
+    },
+    "flat_3d395d04": {
+      "artist": "Gotye",
+      "album": "Gotye",
+      "cover": "assets/covers/flat_3d395d04.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:16Z"
+    },
+    "flat_0b4f062c": {
+      "artist": "Post Malone",
+      "album": "Post Malone",
+      "cover": "assets/covers/flat_0b4f062c.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:17Z"
+    },
+    "flat_b3a747b3": {
+      "artist": "Cali Swag District",
+      "album": "Cali Swag District",
+      "cover": "assets/covers/flat_b3a747b3.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:18Z"
+    },
+    "flat_10ad87b2": {
+      "artist": "Season 25",
+      "album": "Season 25",
+      "cover": "assets/covers/flat_10ad87b2.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:19Z"
+    },
+    "flat_272a1d72": {
+      "artist": "EB3N",
+      "album": "EB3N",
+      "cover": "assets/covers/flat_272a1d72.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:20Z"
+    },
+    "flat_776ba3a1": {
+      "artist": "Jordana",
+      "album": "Jordana",
+      "cover": "assets/covers/flat_776ba3a1.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:22Z"
+    },
+    "flat_cae5f377": {
+      "artist": "MILLENNIUM PARADE",
+      "album": "MILLENNIUM PARADE",
+      "cover": "assets/covers/flat_cae5f377.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:23Z"
+    },
+    "flat_af0427e5": {
+      "artist": "Panchiko",
+      "album": "Panchiko",
+      "cover": "assets/covers/flat_af0427e5.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:24Z"
+    },
+    "flat_4e1fbd06": {
+      "artist": "Charlotte Day Wilson",
+      "album": "Charlotte Day Wilson",
+      "cover": "assets/covers/flat_4e1fbd06.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:25Z"
+    },
+    "flat_306233f2": {
+      "artist": "Jessie Reyez",
+      "album": "Jessie Reyez",
+      "cover": "assets/covers/flat_306233f2.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:26Z"
+    },
+    "flat_5fe3e431": {
+      "artist": "Peter CottonTale",
+      "album": "Peter CottonTale",
+      "cover": "assets/covers/flat_5fe3e431.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:27Z"
+    },
+    "flat_7d207fa6": {
+      "artist": "GIVĒON",
+      "album": "GIVĒON",
+      "cover": "assets/covers/flat_7d207fa6.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:29Z"
+    },
+    "flat_164792ad": {
+      "artist": "Common",
+      "album": "Common",
+      "cover": "assets/covers/flat_164792ad.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:30Z"
+    },
+    "flat_626ba45f": {
+      "artist": "kamen!",
+      "album": "kamen!",
+      "cover": "assets/covers/flat_626ba45f.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:31Z"
+    },
+    "flat_55452aa2": {
+      "artist": "Omar Apollo",
+      "album": "Omar Apollo",
+      "cover": "assets/covers/flat_55452aa2.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:32Z"
+    },
+    "flat_467ecc95": {
+      "artist": "Faye Webster",
+      "album": "Faye Webster",
+      "cover": "assets/covers/flat_467ecc95.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:34Z"
+    },
+    "flat_1991cfad": {
+      "artist": "Mustafa",
+      "album": "Mustafa",
+      "cover": "assets/covers/flat_1991cfad.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:35Z"
+    },
+    "flat_314c738b": {
+      "artist": "Sean Leon",
+      "album": "Sean Leon",
+      "cover": "assets/covers/flat_314c738b.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:36Z"
+    },
+    "flat_9e10b6ea": {
+      "artist": "Strawberry Guy",
+      "album": "Strawberry Guy",
+      "cover": "assets/covers/flat_9e10b6ea.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:37Z"
+    },
+    "flat_d1508ec9": {
+      "artist": "Jacob Collier",
+      "album": "Jacob Collier",
+      "cover": "assets/covers/flat_d1508ec9.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:39Z"
+    },
+    "flat_a62ae9fe": {
+      "artist": "Big Thief",
+      "album": "Big Thief",
+      "cover": "assets/covers/flat_a62ae9fe.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:40Z"
+    },
+    "flat_35172bfa": {
+      "artist": "River Tiber",
+      "album": "River Tiber",
+      "cover": "assets/covers/flat_35172bfa.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:41Z"
+    },
+    "flat_12822b0c": {
+      "artist": "Odd Future",
+      "album": "Odd Future",
+      "cover": "assets/covers/flat_12822b0c.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:42Z"
+    },
+    "flat_ff5367eb": {
+      "artist": "Anuel AA",
+      "album": "Anuel AA",
+      "cover": "assets/covers/flat_ff5367eb.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:44Z"
+    },
+    "flat_50347821": {
+      "artist": "Quevedo",
+      "album": "Quevedo",
+      "cover": "assets/covers/flat_50347821.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:45Z"
+    },
+    "flat_d077b151": {
+      "artist": "Gonzy",
+      "album": "Gonzy",
+      "cover": "assets/covers/flat_d077b151.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:46Z"
+    },
+    "flat_c5a3c5fa": {
+      "artist": "Folklor Latino",
+      "album": "Folklor Latino",
+      "cover": "assets/covers/flat_c5a3c5fa.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:47Z"
+    },
+    "flat_f076288f": {
+      "artist": "Versos Rotos",
+      "album": "Versos Rotos",
+      "cover": "assets/covers/flat_f076288f.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:48:49Z"
+    },
+    "flat_48908278": {
+      "artist": "Mishaal Tamer",
+      "album": "Mishaal Tamer",
+      "cover": "assets/covers/flat_48908278.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:49:05Z"
+    },
+    "flat_e2636ab6": {
+      "artist": "Victoria Amaya",
+      "album": "Victoria Amaya",
+      "cover": "assets/covers/flat_e2636ab6.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:49:06Z"
+    },
+    "flat_72fb6525": {
+      "artist": "Razky",
+      "album": "Razky",
+      "cover": "assets/covers/flat_72fb6525.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:49:08Z"
+    },
+    "flat_54be96df": {
+      "artist": "Phunky London",
+      "album": "Phunky London",
+      "cover": "assets/covers/flat_54be96df.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:49:09Z"
+    },
+    "flat_4d838c82": {
+      "artist": "Milla More",
+      "album": "Milla More",
+      "cover": "assets/covers/flat_4d838c82.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:49:10Z"
+    },
+    "flat_8f5ed693": {
+      "artist": "Orquesta Harlow",
+      "album": "Orquesta Harlow",
+      "cover": "assets/covers/flat_8f5ed693.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:49:12Z"
+    },
+    "flat_d3512d34": {
+      "artist": "Myke Towers",
+      "album": "Myke Towers",
+      "cover": "assets/covers/flat_d3512d34.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:49:13Z"
+    },
+    "flat_d22f6fa9": {
+      "artist": "Jere Klein",
+      "album": "Jere Klein",
+      "cover": "assets/covers/flat_d22f6fa9.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:49:14Z"
+    },
+    "flat_3a060cb5": {
+      "artist": "De La Rose",
+      "album": "De La Rose",
+      "cover": "assets/covers/flat_3a060cb5.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:49:15Z"
+    },
+    "flat_84fa38cb": {
+      "artist": "Chimbala",
+      "album": "Chimbala",
+      "cover": "assets/covers/flat_84fa38cb.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:49:17Z"
+    },
+    "flat_9c0e3c74": {
+      "artist": "J. Park",
+      "album": "J. Park",
+      "cover": "assets/covers/flat_9c0e3c74.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:49:18Z"
+    },
+    "flat_526c3c8e": {
+      "artist": "Cosculluela",
+      "album": "Cosculluela",
+      "cover": "assets/covers/flat_526c3c8e.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:49:20Z"
+    },
+    "flat_2e7ad5d1": {
+      "artist": "Jon Z",
+      "album": "Jon Z",
+      "cover": "assets/covers/flat_2e7ad5d1.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:49:21Z"
+    },
+    "flat_2283bc6d": {
+      "artist": "Ozuna",
+      "album": "Ozuna",
+      "cover": "assets/covers/flat_2283bc6d.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:49:22Z"
+    },
+    "flat_65b5bec6": {
+      "artist": "ARIA VEGA",
+      "album": "ARIA VEGA",
+      "cover": "assets/covers/flat_65b5bec6.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:49:23Z"
+    },
+    "flat_9dae9f5f": {
+      "artist": "Donaty",
+      "album": "Donaty",
+      "cover": "assets/covers/flat_9dae9f5f.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:49:25Z"
+    },
+    "flat_a1df49ab": {
+      "artist": "Sech",
+      "album": "Sech",
+      "cover": "assets/covers/flat_a1df49ab.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:49:26Z"
+    },
+    "flat_1dd8bfcc": {
+      "artist": "Musicologo The Libro",
+      "album": "Musicologo The Libro",
+      "cover": "assets/covers/flat_1dd8bfcc.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:49:27Z"
+    },
+    "flat_207c8795": {
+      "artist": "Katy Perry",
+      "album": "Katy Perry",
+      "cover": "assets/covers/flat_207c8795.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:49:28Z"
+    },
+    "flat_c1f53c6e": {
+      "artist": "Omar Courtz",
+      "album": "Omar Courtz",
+      "cover": "assets/covers/flat_c1f53c6e.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:49:30Z"
+    },
+    "flat_afd30d36": {
+      "artist": "DEKKO",
+      "album": "DEKKO",
+      "cover": "assets/covers/flat_afd30d36.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:49:31Z"
+    },
+    "flat_e90c0c42": {
+      "artist": "Romeo Santos",
+      "album": "Romeo Santos",
+      "cover": "assets/covers/flat_e90c0c42.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:49:32Z"
+    },
+    "flat_35383954": {
+      "artist": "Don Omar",
+      "album": "Don Omar",
+      "cover": "assets/covers/flat_35383954.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:49:33Z"
+    },
+    "flat_67a41a82": {
+      "artist": "Aventura",
+      "album": "Aventura",
+      "cover": "assets/covers/flat_67a41a82.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:49:34Z"
+    },
+    "flat_8846ee4c": {
+      "artist": "Ysi p30",
+      "album": "Ysi p30",
+      "cover": "assets/covers/flat_8846ee4c.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:49:36Z"
+    },
+    "flat_a4dc7704": {
+      "artist": "Yiyo Sarante",
+      "album": "Yiyo Sarante",
+      "cover": "assets/covers/flat_a4dc7704.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:49:37Z"
+    },
+    "flat_0b9a2dfe": {
+      "artist": "Lapiz Conciente",
+      "album": "Lapiz Conciente",
+      "cover": "assets/covers/flat_0b9a2dfe.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:49:38Z"
+    },
+    "flat_c85ecd4a": {
+      "artist": "Dalvin La Melodia",
+      "album": "Dalvin La Melodia",
+      "cover": "assets/covers/flat_c85ecd4a.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:49:39Z"
+    },
+    "flat_c783db66": {
+      "artist": "Eladio Carrion",
+      "album": "Eladio Carrion",
+      "cover": "assets/covers/flat_c783db66.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:49:41Z"
+    },
+    "flat_7200d3ff": {
+      "artist": "Lomiiel",
+      "album": "Lomiiel",
+      "cover": "assets/covers/flat_7200d3ff.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:49:42Z"
+    },
+    "flat_66371eb7": {
+      "artist": "El Alfa",
+      "album": "El Alfa",
+      "cover": "assets/covers/flat_66371eb7.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:49:43Z"
+    },
+    "flat_4af5fde0": {
+      "artist": "Gilberto Santa Rosa",
+      "album": "Gilberto Santa Rosa",
+      "cover": "assets/covers/flat_4af5fde0.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:49:44Z"
+    },
+    "flat_835f8656": {
+      "artist": "Adolescent's Orquesta",
+      "album": "Adolescent's Orquesta",
+      "cover": "assets/covers/flat_835f8656.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:49:45Z"
+    },
+    "flat_9d684170": {
+      "artist": "Jey One",
+      "album": "Jey One",
+      "cover": "assets/covers/flat_9d684170.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:49:47Z"
+    },
+    "flat_c25eecb4": {
+      "artist": "KAROL G",
+      "album": "KAROL G",
+      "cover": "assets/covers/flat_c25eecb4.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:49:48Z"
+    },
+    "flat_8c4968d4": {
+      "artist": "Lil Naay",
+      "album": "Lil Naay",
+      "cover": "assets/covers/flat_8c4968d4.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:49:49Z"
+    },
+    "flat_6d0aaf6d": {
+      "artist": "El Americano 4KT",
+      "album": "El Americano 4KT",
+      "cover": "assets/covers/flat_6d0aaf6d.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:49:50Z"
+    },
+    "flat_1e74318f": {
+      "artist": "Yoan Retro",
+      "album": "Yoan Retro",
+      "cover": "assets/covers/flat_1e74318f.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:50:06Z"
+    },
+    "flat_827cf186": {
+      "artist": "Kiry Curu",
+      "album": "Kiry Curu",
+      "cover": "assets/covers/flat_827cf186.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:50:07Z"
+    },
+    "flat_eaab249d": {
+      "artist": "La Mas Doll",
+      "album": "La Mas Doll",
+      "cover": "assets/covers/flat_eaab249d.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:50:08Z"
+    },
+    "flat_352ea8f8": {
+      "artist": "Yk It’s Junaa",
+      "album": "Yk It’s Junaa",
+      "cover": "assets/covers/flat_352ea8f8.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:50:09Z"
+    },
+    "flat_54e779a8": {
+      "artist": "Køddy G",
+      "album": "Køddy G",
+      "cover": "assets/covers/flat_54e779a8.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:50:11Z"
+    },
+    "flat_6db57503": {
+      "artist": "Kreizy k",
+      "album": "Kreizy k",
+      "cover": "assets/covers/flat_6db57503.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:50:12Z"
+    },
+    "flat_db1d0a60": {
+      "artist": "Ezzy R",
+      "album": "Ezzy R",
+      "cover": "assets/covers/flat_db1d0a60.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:50:13Z"
+    },
+    "flat_1253f616": {
+      "artist": "Fronti",
+      "album": "Fronti",
+      "cover": "assets/covers/flat_1253f616.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:50:14Z"
+    },
+    "flat_50a623eb": {
+      "artist": "BTS",
+      "album": "BTS",
+      "cover": "assets/covers/flat_50a623eb.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-08T03:50:15Z"
     }
   },
   "lyrics": {

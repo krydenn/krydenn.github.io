@@ -106,6 +106,22 @@ const K = {
  * =========================================================================== */
 
 const coverCache = new Map();
+let artistCoverMap = null;
+
+/** First real cover found for an artist, used when an album has none. */
+function artistCoverFor(artistName) {
+  if (!artistCoverMap) {
+    artistCoverMap = new Map();
+    for (const album of drive.albums) {
+      const meta = drive.metaForAlbum(album.id);
+      if (meta && meta.cover) {
+        const key = String(album.artistName || '').toLowerCase();
+        if (!artistCoverMap.has(key)) artistCoverMap.set(key, meta.cover);
+      }
+    }
+  }
+  return artistCoverMap.get(String(artistName || '').toLowerCase()) || null;
+}
 
 /**
  * Deterministic, high-craft generative cover. Never a broken image.
@@ -182,6 +198,34 @@ function repoPath(path) {
  * @param {any} album
  * @returns {{ src: string, seed: string, local: boolean, generated: boolean }}
  */
+let trackCoverMap = null;
+
+/** First cover found for a track name, used by duplicate playlist entries. */
+function coverForTrackName(name) {
+  if (!trackCoverMap) {
+    trackCoverMap = new Map();
+    for (const track of drive.tracks) {
+      const meta = drive.metaForAlbum(track.albumId);
+      if (meta && meta.cover) {
+        const key = String(track.name || '').toLowerCase().trim();
+        if (key && !trackCoverMap.has(key)) trackCoverMap.set(key, meta.cover);
+      }
+    }
+  }
+  return trackCoverMap.get(String(name || '').toLowerCase().trim()) || null;
+}
+
+function albumSharedCover(album) {
+  const ids = (album && album.trackIds) || [];
+  for (const id of ids.slice(0, 4)) {
+    const track = drive.getTrack(id);
+    if (!track) continue;
+    const cover = coverForTrackName(track.name);
+    if (cover) return cover;
+  }
+  return null;
+}
+
 function albumCover(album) {
   const seed = `${(album && album.artistName) || ''} ${(album && album.name) || ''}`.trim() || 'Reapify';
   if (!album) return { src: generativeCover(seed), seed, local: true, generated: true };
@@ -196,11 +240,18 @@ function albumCover(album) {
   } else if (album.imageIds && album.imageIds.length) {
     resolved = { src: drive.coverUrl(album.imageIds[0]), seed, local: false, generated: false };
   } else {
-    resolved = { src: generativeCover(seed), seed, local: true, generated: true };
+    const shared = albumSharedCover(album) || artistCoverFor(album.artistName);
+    if (shared) {
+      resolved = { src: repoPath(shared), seed, local: true, generated: false };
+    } else {
+      resolved = { src: generativeCover(seed), seed, local: true, generated: true };
+    }
   }
+
   coverCache.set(`album:${album.id}`, resolved);
   return resolved;
 }
+
 
 function artistCover(artist) {
   const albumIds = (artist && artist.albumIds) || [];
@@ -3339,6 +3390,9 @@ export const reapify = {
   /** Called after app.js finished loading the index. */
   onLibraryUpdated() {
     if (!state.mounted) return;
+    coverCache.clear();
+    artistCoverMap = null;
+    trackCoverMap = null;
     renderSources();
     applyReapifyRoute(currentSegments());
   },
