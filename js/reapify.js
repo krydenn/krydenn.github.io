@@ -399,11 +399,12 @@ async function loadCurrent(autoplay) {
   player.blobAttempted = false;
   player.retried = false;
   player.keyTries = 0;
-  player.buffering = false;
   if (player.skipTimer) {
     window.clearTimeout(player.skipTimer);
     player.skipTimer = null;
   }
+  if (player.abort) player.abort.abort();
+  player.abort = new AbortController();
   cleanupBlob();
 
   setNowPlaying(track);
@@ -411,7 +412,6 @@ async function loadCurrent(autoplay) {
   renderQueueDrawer();
   updateActiveRows();
 
-  // A cached copy always wins: it survives Drive throttling and plays instantly.
   let cached = null;
   try {
     cached = await Promise.race([
@@ -424,16 +424,38 @@ async function loadCurrent(autoplay) {
   if (token !== player.loadToken) return;
 
   if (cached) {
-    player.blobUrl = URL.createObjectURL(cached);
-    player.blobMode = true;
-    els.audio.src = player.blobUrl;
-  } else {
-    els.audio.src = drive.streamUrl(track.id);
+    useBlobSource(cached, autoplay);
+    return;
   }
-  els.audio.load();
 
-  if (autoplay) safePlay();
-  updatePlayingUI();
+  // One download per track instead of a streaming connection that issues many
+  // Range requests. Google throttles networks that look like automated query
+  // traffic, so fewer requests is the difference between playing and a block.
+  els.audio.classList.add('is-buffering');
+  els.seekWrap.classList.add('is-buffering');
+  try {
+    const result = await drive.fetchMediaBlob(track.id, {
+      mimeType: track.mimeType,
+      signal: player.abort.signal,
+    });
+    if (token !== player.loadToken) {
+      result.revoke();
+      return;
+    }
+    await drive.storeAudio(track.id, result.blob);
+    result.revoke();
+    useBlobSource(result.blob, autoplay);
+  } catch (err) {
+    if (err && err.name === 'AbortError') return;
+    console.warn('[reapify] buffer failed', err);
+    if (token === player.loadToken) {
+      state.ctx.toast('Google refused this download — changing key…', 'info', 2200);
+      skipAfterFailure('Google refused the download.');
+    }
+  } finally {
+    els.audio.classList.remove('is-buffering');
+    els.seekWrap.classList.remove('is-buffering');
+  }
 }
 
 function safePlay() {
@@ -451,13 +473,14 @@ function safePlay() {
   }
 }
 
-function useBlobSource(blob) {
+function useBlobSource(blob, autoplay = true) {
   cleanupBlob();
   player.blobUrl = URL.createObjectURL(blob);
   player.blobMode = true;
   els.audio.src = player.blobUrl;
   els.audio.load();
-  safePlay();
+  if (autoplay) safePlay();
+  updatePlayingUI();
 }
 
 async function tryBlobFallback(reason) {

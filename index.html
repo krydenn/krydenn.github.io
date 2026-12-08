@@ -1,7 +1,14 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
-  <script>window.REAPIFY_ONLY = true;</script>
+  <script>
+    window.REAPIFY_ONLY = true;
+    /* Optional: route Drive API + audio through a proxy you control, to avoid
+       IP-level "automated queries" blocks. Example (CloudFront behavior):
+       window.REAPERHUB_API_BASE = 'https://d3cvwdeox953uy.cloudfront.net/drive/v3/files';
+       Leave empty to call Google directly. */
+    window.REAPERHUB_API_BASE = window.REAPERHUB_API_BASE || '';
+  </script>
   <style>
     /* Reapify-only build: no lock screen, no hub, no stream. */
     #pin-screen, #view-hub, #view-stream { display: none !important; }
