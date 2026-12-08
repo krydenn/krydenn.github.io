@@ -40,3 +40,25 @@ fixed from the page itself. Two mitigations are built in:
    `www.googleapis.com`). The app then performs every Drive call and every audio
    download through that host, so Google sees the proxy's IP rather than yours.
    The proxy must return `Access-Control-Allow-Origin` for this origin.
+## Hybrid library (GitHub packs + Drive)
+
+Light files (`.opus` / `.m4a` / `.mp3`) are split across public GitHub Pages
+repositories (`reapify-pack-1` … `reapify-pack-6`, 812 files, 4.3 GB, all
+under 780 MB per pack and under 100 MB per file). `data/pack_urls.json` maps
+every file name to its pack URL.
+
+At play time Reapify looks the track up in that manifest first:
+
+- **found** → the file is fetched from `kryreaper.github.io` (same origin, no
+  Google Drive API, no API key) and played from the local audio cache;
+- **not found** (the FLACs) → Google Drive with the existing cache, retries and
+  two-key failover.
+
+Rebuild the packs after adding music:
+
+```powershell
+python scripts/build_packs.py --music "C:\Users\bendy\Music\Mornye" --push
+```
+
+(`--push` creates the repos and enables Pages; without it the script only
+prints the plan and regenerates `data/pack_urls.json`.)
