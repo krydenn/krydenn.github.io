@@ -429,6 +429,28 @@ async function loadCurrent(autoplay) {
     return;
   }
 
+  // Light tracks live on GitHub Pages packs: same origin, no Drive API and no
+  // API key at all. Only the heavy files fall through to Google Drive.
+  await drive.loadPackUrls();
+  const packUrl = drive.packUrlFor(track);
+  if (packUrl) {
+    try {
+      els.audio.classList.add('is-buffering');
+      els.seekWrap.classList.add('is-buffering');
+      const packed = await drive.fetchPackBlob(packUrl, track.mimeType, player.abort.signal);
+      if (token !== player.loadToken) return;
+      await drive.storeAudio(track.id, packed.blob);
+      useBlobSource(packed.blob, autoplay);
+      return;
+    } catch (err) {
+      if (err && err.name === 'AbortError') return;
+      console.warn('[reapify] pack fetch failed, falling back to Drive', err);
+    } finally {
+      els.audio.classList.remove('is-buffering');
+      els.seekWrap.classList.remove('is-buffering');
+    }
+  }
+
   // One download per track instead of a streaming connection that issues many
   // Range requests. Google throttles networks that look like automated query
   // traffic, so fewer requests is the difference between playing and a block.

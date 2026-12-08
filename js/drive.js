@@ -425,6 +425,45 @@ class DriveClient {
     return this._apiBase !== GOOGLE_API_BASE;
   }
 
+  /** Load ./data/pack_urls.json: light tracks hosted on GitHub Pages packs. */
+  async loadPackUrls() {
+    if (this._packUrls) return this._packUrls;
+    if (this._packLoading) return this._packLoading;
+    this._packLoading = (async () => {
+      try {
+        const response = await fetch('./data/pack_urls.json', { cache: 'no-cache' });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        const payload = await response.json();
+        this._packUrls = payload && payload.files ? payload.files : {};
+      } catch {
+        this._packUrls = {};
+      }
+      return this._packUrls;
+    })();
+    return this._packLoading;
+  }
+
+  /** GitHub Pages URL for a track, or null when it lives on Drive. */
+  packUrlFor(track) {
+    if (!this._packUrls || !track) return null;
+    const name = String(track.fileName || '');
+    if (!name) return null;
+    const key = name.normalize('NFC').toLowerCase().trim();
+    return this._packUrls[key] || null;
+  }
+
+  /** Fetch a pack file (same origin) as a blob. */
+  async fetchPackBlob(url, mimeType, signal) {
+    const response = await fetch(url, { signal, cache: 'force-cache' });
+    if (!response.ok) {
+      throw new DriveError(`Pack returned ${response.status}.`, 'pack-fetch', response.status);
+    }
+    const raw = await response.blob();
+    const type = mimeType || raw.type || 'audio/mpeg';
+    const blob = raw.type === type ? raw : new Blob([raw], { type });
+    return { blob, size: blob.size, type };
+  }
+
   /** Use Google directly if the CloudFront proxy is not configured. */
   useDirectApi() {
     if (this._apiBase === GOOGLE_API_BASE) return false;
