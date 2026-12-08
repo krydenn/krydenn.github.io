@@ -691,11 +691,43 @@ class DriveClient {
       }
     }
 
+    // A bundled index (data/library.json) means the first visit never has to
+    // crawl Drive at all. Only an explicit Sync Drive (force) bypasses it.
+    if (!options.force) {
+      const bundled = await this.loadBundledIndex();
+      if (bundled) {
+        this._library = bundled;
+        this._finalize(bundled);
+        return { library: bundled, fromStatic: true };
+      }
+    }
+
     const library = await this.crawl({ onProgress: options.onProgress, sources });
     this._library = library;
     this._finalize(library);
     this.writeCache(library);
     return { library, fromCache: false };
+  }
+
+  /**
+   * Read ./data/library.json, the index generated offline from the library.
+   * @returns {Promise<any|null>}
+   */
+  async loadBundledIndex() {
+    if (this._bundledIndex !== undefined) return this._bundledIndex;
+    try {
+      const response = await fetch('./data/library.json', { cache: 'no-cache' });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      const payload = await response.json();
+      if (!payload || !payload.music || !Array.isArray(payload.music.tracks)) {
+        throw new Error('unexpected shape');
+      }
+      this._bundledIndex = payload;
+    } catch (err) {
+      console.warn('[drive] no bundled index', err && err.message ? err.message : err);
+      this._bundledIndex = null;
+    }
+    return this._bundledIndex;
   }
 
   /**

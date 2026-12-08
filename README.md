@@ -62,3 +62,11 @@ python scripts/build_packs.py --music "C:\Users\bendy\Music\Mornye" --push
 
 (`--push` creates the repos and enables Pages; without it the script only
 prints the plan and regenerates `data/pack_urls.json`.)
+### Bundled index (data/library.json)
+
+The track list is also baked into ``data/library.json`` (1191 tracks, 455 albums,
+8 playlists). On a first visit the app reads that file instead of crawling
+Drive, so opening the page makes **zero** Google requests; light tracks then
+play from the packs. ``Sync Drive`` (force) still re-crawls when you need fresh
+metadata. Regenerate the file after adding music by exporting the current index
+(from a sync) and replacing ``data/library.json``.
