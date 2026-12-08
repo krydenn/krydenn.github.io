@@ -1,0 +1,427 @@
+/* ============================================================================
+   ReaperHub — theme.css  ·  "Obsidian" design system
+   Black canvas, electric blue, cyan highlight. One language for all modules.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. Core palette
+   -------------------------------------------------------------------------- */
+:root {
+  /* Blue-black surfaces */
+  --surface-0: #05060a;
+  --surface-1: #0a0d14;
+  --surface-2: #10141e;
+  --surface-3: #171d2a;
+  --surface-4: #1f2736;
+
+  /* Text */
+  --on-surface: #e9eef8;
+  --on-surface-variant: #94a2b8;
+  --on-surface-faint: #5c6980;
+  --outline: #232c3d;
+  --outline-soft: rgba(255, 255, 255, 0.07);
+  --outline-strong: rgba(255, 255, 255, 0.14);
+
+  /* Accent — electric blue */
+  --accent: #2e7bff;
+  --accent-bright: #5a97ff;
+  --accent-deep: #0f3e8c;
+  --accent-wash: rgba(46, 123, 255, 0.14);
+  --accent-ink: #04101f;
+
+  /* Highlight — cyan */
+  --accent-2: #5fe1ff;
+  --accent-2-soft: rgba(95, 225, 255, 0.14);
+  --accent-2-line: rgba(95, 225, 255, 0.55);
+
+  /* Semantic */
+  --danger: #ff5a6a;
+  --danger-wash: rgba(255, 90, 106, 0.13);
+  --warning: #f2b34c;
+  --success: #2e7bff;
+  --info: #5fe1ff;
+
+  /* Compat aliases — older rules keep working, in the new palette */
+  --emerald: var(--accent);
+  --emerald-bright: var(--accent-bright);
+  --emerald-deep: var(--accent-deep);
+  --emerald-wash: var(--accent-wash);
+  --emerald-ink: var(--accent-ink);
+  --navi: var(--accent-2);
+  --navi-soft: var(--accent-2-soft);
+  --navi-line: var(--accent-2-line);
+  --kokiri: var(--accent);
+  --goron: var(--danger);
+  --zora: var(--accent-2);
+
+  /* Scrims */
+  --scrim: rgba(3, 5, 10, 0.72);
+  --scrim-strong: rgba(2, 3, 6, 0.9);
+
+  /* App defaults */
+  --app-bg: var(--surface-0);
+  --app-fg: var(--on-surface);
+  --app-accent: var(--accent);
+  --app-accent-fg: var(--accent-ink);
+  --app-panel: var(--surface-1);
+  --app-panel-2: var(--surface-2);
+  --app-border: var(--outline-soft);
+
+  /* Motion */
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-emphasized: cubic-bezier(0.2, 0, 0, 1);
+  --ease-decelerate: cubic-bezier(0, 0, 0, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --dur-1: 90ms;
+  --dur-2: 160ms;
+  --dur-3: 240ms;
+  --dur-4: 380ms;
+
+  /* Shape — tighter, more technical */
+  --r-xs: 4px;
+  --r-sm: 8px;
+  --r-md: 10px;
+  --r-lg: 14px;
+  --r-xl: 18px;
+  --r-2xl: 22px;
+  --r-full: 999px;
+
+  /* Spacing */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+  --sp-7: 32px;
+  --sp-8: 40px;
+  --sp-9: 56px;
+
+  /* Elevation — blue-black */
+  --elev-0: none;
+  --elev-1: 0 1px 2px rgba(0, 0, 0, 0.5);
+  --elev-2: 0 4px 12px rgba(3, 6, 12, 0.55);
+  --elev-3: 0 12px 32px rgba(3, 6, 12, 0.6);
+  --elev-4: 0 24px 64px rgba(3, 6, 12, 0.72);
+  --elev-navi: 0 0 0 1px var(--accent-2-line), 0 0 22px rgba(46, 123, 255, 0.3);
+
+  /* Typography */
+  --font-ui: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  --font-display: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas,
+    "Liberation Mono", monospace;
+
+  --fs-display: clamp(1.9rem, 1.3rem + 2.6vw, 3rem);
+  --fs-headline: clamp(1.45rem, 1.2rem + 1.4vw, 2.1rem);
+  --fs-title: 1.1875rem;
+  --fs-body: 0.9375rem;
+  --fs-label: 0.8125rem;
+  --fs-micro: 0.6875rem;
+
+  --lh-tight: 1.14;
+  --lh-snug: 1.35;
+  --lh-normal: 1.55;
+
+  /* Z-index */
+  --z-base: 0;
+  --z-sticky: 20;
+  --z-sidebar: 40;
+  --z-player: 60;
+  --z-drawer: 80;
+  --z-modal: 100;
+  --z-theater: 120;
+  --z-toast: 140;
+
+  /* Layout */
+  --hub-max: 1120px;
+  --sidebar-w: 248px;
+  --player-h: 88px;
+  --topbar-h: 64px;
+
+  color-scheme: dark;
+}
+
+/* --------------------------------------------------------------------------
+   2. Reapify scope
+   -------------------------------------------------------------------------- */
+.reapify-scope {
+  --app-bg: #05060a;
+  --app-fg: #e9eef8;
+  --app-accent: var(--accent);
+  --app-accent-fg: var(--accent-ink);
+  --app-panel: #0a0d14;
+  --app-panel-2: #10141e;
+  --app-border: rgba(255, 255, 255, 0.08);
+
+  --sp-bg: #05060a;
+  --sp-surface: #0a0d14;
+  --sp-surface-2: #10141e;
+  --sp-surface-3: #171d2a;
+  --sp-surface-4: #1f2736;
+  --sp-hover: rgba(255, 255, 255, 0.07);
+  --sp-text: #e9eef8;
+  --sp-subdued: #94a2b8;
+  --sp-faint: #5c6980;
+  --sp-divider: rgba(255, 255, 255, 0.09);
+  --sp-green: var(--accent);
+  --sp-green-hover: var(--accent-bright);
+  --sp-radius: 8px;
+  --sp-radius-lg: 12px;
+  --sp-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
+  --sp-dynamic-a: #16223b;
+  --sp-dynamic-b: #05070c;
+}
+
+/* --------------------------------------------------------------------------
+   3. ReaperStream scope
+   -------------------------------------------------------------------------- */
+.stream-scope {
+  --app-bg: #05060a;
+  --app-fg: #e9eef8;
+  --app-accent: var(--accent-2);
+  --app-accent-fg: #04121a;
+  --app-panel: #0a0d14;
+  --app-panel-2: #10141e;
+  --app-border: rgba(255, 255, 255, 0.08);
+
+  --nf-bg: #05060a;
+  --nf-panel: #0a0d14;
+  --nf-panel-2: #10141e;
+  --nf-text: #e9eef8;
+  --nf-muted: #94a2b8;
+  --nf-red: var(--accent);
+  --nf-hover: rgba(255, 255, 255, 0.06);
+}
+
+/* --------------------------------------------------------------------------
+   4. Reset / baseline
+   -------------------------------------------------------------------------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100%;
+  background: var(--app-bg);
+  color: var(--app-fg);
+  font-family: var(--font-ui);
+  font-size: var(--fs-body);
+  line-height: var(--lh-normal);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: var(--lh-tight);
+  letter-spacing: -0.02em;
+}
+
+p {
+  margin: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  margin: 0;
+}
+
+button {
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img,
+svg,
+video,
+canvas,
+iframe {
+  display: block;
+  max-width: 100%;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+[hidden],
+.is-hidden {
+  display: none !important;
+}
+
+:focus {
+  outline: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-2);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.reapify-scope :focus-visible,
+.stream-scope :focus-visible {
+  outline: 2px solid var(--accent-2);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 4px var(--accent-2-soft);
+}
+
+::selection {
+  background: var(--accent);
+  color: #fff;
+}
+
+/* Scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.18) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.16);
+  border-radius: var(--r-full);
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.3);
+  background-clip: content-box;
+}
+
+/* --------------------------------------------------------------------------
+   5. Utilities
+   -------------------------------------------------------------------------- */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.no-select {
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+  flex: 0 0 auto;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.icon--sm {
+  width: 16px;
+  height: 16px;
+}
+
+.icon--lg {
+  width: 26px;
+  height: 26px;
+}
+
+.icon--fill {
+  fill: currentColor;
+  stroke: none;
+}
+
+/* --------------------------------------------------------------------------
+   6. Motion preferences
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  body {
+    overflow: visible;
+    background: #fff;
+    color: #000;
+  }
+
+  .player-bar,
+  .sidebar,
+  .topbar,
+  .pin-screen {
+    display: none !important;
+  }
+}
