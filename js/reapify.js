@@ -305,6 +305,7 @@ const player = {
   buffering: false,
   skipTimer: null,
   keyTries: 0,
+  blockRetries: 0,
   loadToken: 0,
   prefetching: null,
   seeking: false,
@@ -447,11 +448,27 @@ async function loadCurrent(autoplay) {
     useBlobSource(result.blob, autoplay);
   } catch (err) {
     if (err && err.name === 'AbortError') return;
+    if (token !== player.loadToken) return;
     console.warn('[reapify] buffer failed', err);
-    if (token === player.loadToken) {
-      state.ctx.toast('Google refused this download — changing key…', 'info', 2200);
-      skipAfterFailure('Google refused the download.');
+
+    // Google's "automated queries" page is an IP-level block that lifts after a
+    // while. Ride it out instead of skipping straight away.
+    if (player.blockRetries < 2) {
+      player.blockRetries += 1;
+      const wait = player.blockRetries === 1 ? 15000 : 45000;
+      state.ctx.toast(
+        `Google is limiting this network. Retrying in ${Math.round(wait / 1000)}s…`,
+        'error',
+        wait + 1200
+      );
+      const retryId = track.id;
+      window.setTimeout(() => {
+        if (player.trackId === retryId) loadCurrent(true);
+      }, wait);
+      return;
     }
+
+    skipAfterFailure('Google refused the download.');
   } finally {
     els.audio.classList.remove('is-buffering');
     els.seekWrap.classList.remove('is-buffering');
@@ -479,6 +496,7 @@ function useBlobSource(blob, autoplay = true) {
   player.blobMode = true;
   els.audio.src = player.blobUrl;
   els.audio.load();
+  player.blockRetries = 0;
   if (autoplay) safePlay();
   updatePlayingUI();
 }
