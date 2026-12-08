@@ -1,5 +1,5 @@
 /**
- * ReaperHub — drive.js
+ * Reapify — drive.js
  * ---------------------------------------------------------------------------
  * A deliberately small Google Drive v3 client that runs with a plain API key.
  * No OAuth, no SDK, no redirect flows — just fetch() against googleapis.com,
@@ -8,7 +8,7 @@
  * Responsibilities
  *   · crawl the decrypted root folder
  *   · isolate the `music` subtree  (Artist → Album → tracks)
- *   · ingest every OTHER top-level folder as ReaperStream content
+ *   · (video folders are ignored by this player)
  *   · flatten both into one JSON-serialisable index, cached in localStorage
  *   · hand out playback / thumbnail / preview URLs
  *
@@ -21,7 +21,7 @@
  * Configuration
  * =========================================================================== */
 
-/** Public API key for the ReaperHub Drive project. Referrer-restricted. */
+/** Public API key for the Reapify Drive project. Referrer-restricted. */
 export const DRIVE_API_KEYS = [
   // Two projects: when one key's quota is exhausted the other takes over.
   'AIzaSyA-W4wsdQxmMqz7srWjdeRd2I2uVJd9NRc',
@@ -52,8 +52,8 @@ const PROXY_API_PATH = '/drive/v3/files';
  * Elsewhere the app talks to Google directly.
  */
 function resolveApiBase() {
-  if (typeof window !== 'undefined' && window.REAPERHUB_API_BASE) {
-    return String(window.REAPERHUB_API_BASE).replace(/\/$/, '');
+  if (typeof window !== 'undefined' && window.REAPIFY_API_BASE) {
+    return String(window.REAPIFY_API_BASE).replace(/\/$/, '');
   }
   if (typeof location !== 'undefined' && /\.cloudfront\.net$/.test(location.hostname)) {
     return `${location.origin}${PROXY_API_PATH}`;
@@ -62,9 +62,9 @@ function resolveApiBase() {
 }
 
 const API_BASE = resolveApiBase();
-const CACHE_KEY = 'reaperhub.drive.index.v3';
+const CACHE_KEY = 'reapify.drive.index.v3';
 const CACHE_VERSION = 6;
-const MEDIA_CACHE_DB = 'reaperhub-media';
+const MEDIA_CACHE_DB = 'reapify-media';
 const MEDIA_CACHE_STORE = 'audio';
 const MEDIA_CACHE_BUDGET = 4096 * 1024 * 1024;
 
@@ -758,9 +758,6 @@ class DriveClient {
         musicPlaylistsId = inner.id;
       }
     }
-    const streamFolders = rootFolders.filter(
-      (f) => f !== musicFolder && f !== playlistsFolder
-    );
 
     const music = {
       artists: [],
@@ -824,67 +821,10 @@ class DriveClient {
     }
 
     const streams = { categories: [], videos: [] };
-    for (let i = 0; i < streamFolders.length; i += 1) {
-      const folder = streamFolders[i];
-      onProgress({
-        phase: 'videos',
-        message: `Indexing “${folder.name}” (${i + 1}/${streamFolders.length})…`,
-      });
-      try {
-        const category = await this._crawlCategory(folder, onProgress);
-        if (category && category.videos.length > 0) {
-          streams.videos.push(...category.videoObjects);
-          const stored = { ...category };
-          delete stored.videoObjects;
-          streams.categories.push(stored);
-        }
-      } catch (err) {
-        console.warn('[drive] category failed', folder.id, err);
-        onProgress({
-          phase: 'warn',
-          message: `Skipped “${folder.name}” (${err && err.message ? err.message : 'error'}).`,
-        });
-      }
-    }
-
-    // Videos sitting loose in the vault root get their own collection.
-    const looseRootVideos = rootFiles.filter(isVideo);
-    if (looseRootVideos.length) {
-      const looseGroup = { id: '__loose__', name: 'Loose videos', path: [], videos: [] };
-      for (const file of looseRootVideos) {
-        const video = {
-          id: file.id,
-          name: cleanVideoName(file.name),
-          rawName: file.name,
-          mimeType: file.mimeType,
-          size: file.size,
-          createdTime: file.createdTime,
-          modifiedTime: file.modifiedTime,
-          durationMs: file.durationMs || 0,
-          ext: extOf(file.name),
-          categoryId: '__loose__',
-          categoryName: 'Loose videos',
-          groupId: '__loose__',
-          groupName: 'Loose videos',
-          path: [],
-        };
-        looseGroup.videos.push(video.id);
-        streams.videos.push(video);
-      }
-      streams.categories.push({
-        id: '__loose__',
-        name: 'Loose videos',
-        groups: [looseGroup],
-        videos: looseGroup.videos.slice(),
-        coverImageId: null,
-      });
-    }
 
     // De-duplicate by id, keep first occurrence.
     const seenTracks = new Set();
     music.tracks = music.tracks.filter((t) => (seenTracks.has(t.id) ? false : (seenTracks.add(t.id), true)));
-    const seenVideos = new Set();
-    streams.videos = streams.videos.filter((v) => (seenVideos.has(v.id) ? false : (seenVideos.add(v.id), true)));
 
     const library = {
       version: CACHE_VERSION,
@@ -898,7 +838,7 @@ class DriveClient {
 
     onProgress({
       phase: 'done',
-      message: `Indexed ${music.tracks.length} tracks and ${streams.videos.length} videos.`,
+      message: `Indexed ${music.tracks.length} tracks.`,
       tracks: music.tracks.length,
       videos: streams.videos.length,
     });
@@ -1156,7 +1096,7 @@ class DriveClient {
   }
 
   /**
-   * A top-level non-music folder becomes a ReaperStream category.
+   * Video category crawl (unused by Reapify, kept for compatibility).
    * @param {any} folder
    * @param {(p: object) => void} onProgress
    */

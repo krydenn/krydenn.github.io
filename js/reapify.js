@@ -1,5 +1,5 @@
 /**
- * ReaperHub — reapify.js
+ * Reapify — reapify.js
  * ---------------------------------------------------------------------------
  * The music half of the app: a Spotify-shaped client over the Drive index.
  *
@@ -16,7 +16,7 @@
  * No frameworks. No network beyond googleapis.com + same-origin JSON.
  */
 
-import { drive, formatBytes } from './drive.js?v=20261201l';
+import { drive, formatBytes } from './drive.js?v=20261201m';
 
 /* ===========================================================================
  * 1. Utilities & storage
@@ -39,7 +39,7 @@ const esc = (value) =>
 const clamp = (n, min, max) => Math.min(max, Math.max(min, n));
 
 function hashString(input) {
-  const str = String(input || 'reaperhub');
+  const str = String(input || 'reapify');
   let h = 2166136261 >>> 0;
   for (let i = 0; i < str.length; i += 1) {
     h ^= str.charCodeAt(i);
@@ -183,7 +183,7 @@ function repoPath(path) {
  * @returns {{ src: string, seed: string, local: boolean, generated: boolean }}
  */
 function albumCover(album) {
-  const seed = `${(album && album.artistName) || ''} ${(album && album.name) || ''}`.trim() || 'ReaperHub';
+  const seed = `${(album && album.artistName) || ''} ${(album && album.name) || ''}`.trim() || 'Reapify';
   if (!album) return { src: generativeCover(seed), seed, local: true, generated: true };
 
   const cached = coverCache.get(`album:${album.id}`);
@@ -244,7 +244,7 @@ function applyImageFallbacks(root) {
     img.addEventListener(
       'error',
       () => {
-        const seed = img.dataset.seed || 'ReaperHub';
+        const seed = img.dataset.seed || 'Reapify';
         img.removeAttribute('data-seed');
         img.src = generativeCover(seed);
       },

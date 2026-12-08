@@ -1,32 +1,20 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
-  <script>
-    window.REAPIFY_ONLY = true;
-    /* Optional: route Drive API + audio through a proxy you control, to avoid
-       IP-level "automated queries" blocks. Example (CloudFront behavior):
-       window.REAPERHUB_API_BASE = 'https://d3cvwdeox953uy.cloudfront.net/drive/v3/files';
-       Leave empty to call Google directly. */
-    window.REAPERHUB_API_BASE = window.REAPERHUB_API_BASE || '';
-  </script>
-  <style>
-    /* Reapify-only build: no lock screen, no hub, no stream. */
-    #pin-screen, #view-hub, #view-stream { display: none !important; }
-    #rp-topbar [data-route="hub"] { display: none !important; }
-  </style>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="dark" />
   <meta name="theme-color" content="#05060A" />
-  <meta name="description" content="ReaperHub — a private, self-hosted media workspace." />
+  <meta name="description" content="Reapify — a self-hosted music player for a Google Drive library." />
   <meta name="robots" content="noindex, nofollow, noarchive" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <title>Reapify</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2305060A'/%3E%3Cpath d='M11 21V11l10 5-10 5z' fill='%232E7BFF'/%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="./css/theme.css?v=20261201l" />
-  <link rel="stylesheet" href="./css/components.css?v=20261201l" />
+  <link rel="stylesheet" href="./css/theme.css?v=20261201m" />
+  <link rel="stylesheet" href="./css/components.css?v=20261201m" />
 </head>
 <body>
+
 
   <!-- ======================================================================
        Icon sprite. Every icon in the app comes from here — no icon CDN.
@@ -240,197 +228,7 @@
       </symbol>
     </defs>
   </svg>
-
-  <!-- ======================================================================
-       PIN LOCK — the only thing rendered before unlock.
-       ====================================================================== -->
-  <section class="pin-screen" id="pin-screen" aria-labelledby="pin-title">
-    <div class="pin-aurora" aria-hidden="true"></div>
-
-    <main class="pin-shell" id="pin-card">
-      <aside class="pin-brand">
-        <span class="pin-brand-mark" aria-hidden="true">
-          <svg class="icon"><use href="#i-mark" /></svg>
-        </span>
-        <h1 class="pin-title" id="pin-title">ReaperHub</h1>
-        <p class="pin-sub">Music, video and games</p>
-      </aside>
-
-      <div class="pin-entry">
-        <label class="pin-label" for="pin-input">Enter PIN</label>
-
-        <form class="pin-form" id="pin-form" autocomplete="off" novalidate>
-          <input
-            class="pin-input"
-            id="pin-input"
-            name="pin"
-            type="password"
-            inputmode="numeric"
-            pattern="[0-9]*"
-            maxlength="24"
-            autocomplete="off"
-            autocapitalize="off"
-            autocorrect="off"
-            spellcheck="false"
-            enterkeyhint="go"
-            aria-label="PIN"
-          />
-          <button class="pin-submit" type="submit" aria-label="Unlock">
-            <svg class="icon"><use href="#i-arrow-right" /></svg>
-          </button>
-        </form>
-
-        <p class="pin-error" id="pin-error" role="alert" aria-live="polite"></p>
-
-        <div class="pin-keypad" id="pin-keypad" aria-label="Numeric keypad">
-          <button class="pin-key" type="button" data-key="1">1</button>
-          <button class="pin-key" type="button" data-key="2">2</button>
-          <button class="pin-key" type="button" data-key="3">3</button>
-          <button class="pin-key" type="button" data-key="4">4</button>
-          <button class="pin-key" type="button" data-key="5">5</button>
-          <button class="pin-key" type="button" data-key="6">6</button>
-          <button class="pin-key" type="button" data-key="7">7</button>
-          <button class="pin-key" type="button" data-key="8">8</button>
-          <button class="pin-key" type="button" data-key="9">9</button>
-          <button class="pin-key pin-key--ghost" type="button" data-key="clear" aria-label="Clear">AC</button>
-          <button class="pin-key" type="button" data-key="0">0</button>
-          <button class="pin-key pin-key--ghost" type="button" data-key="back" aria-label="Delete last digit">
-            <svg class="icon icon--sm" style="margin:0 auto"><use href="#i-chev-left" /></svg>
-          </button>
-        </div>
-      </div>
-    </main>
-  </section>
-
-  <!-- ======================================================================
-       APPLICATION
-       ====================================================================== -->
-  <div id="app" hidden>
-
-    <!-- ------------------------------------------------------------------
-         HUB
-         ------------------------------------------------------------------ -->
-    <section class="view hub-scope" id="view-hub" aria-label="ReaperHub">
-      <div class="hub">
-        <header class="hub-topbar">
-          <a class="hub-brand" href="#/hub" data-route="hub" aria-label="ReaperHub home">
-            <span class="hub-brand-mark">
-              <svg class="icon"><use href="#i-mark" /></svg>
-            </span>
-            <span class="hub-brand-name">ReaperHub</span>
-          </a>
-
-          <nav class="hub-nav" aria-label="Primary">
-            <a class="hub-nav-link is-active" href="#/hub" data-route="hub">Home</a>
-            <a class="hub-nav-link" href="#/reapify" data-route="reapify">Music</a>
-            <a class="hub-nav-link" href="#/stream" data-route="stream">Stream</a>
-          </nav>
-        </header>
-
-        <div class="hub-scroll" id="hub-scroll">
-          <div class="hub-inner">
-            <header class="hub-head">
-              <h1 class="hub-page-title">Home</h1>
-              <p class="hub-head-meta" id="hub-meta"></p>
-            </header>
-
-            <div class="hub-cards">
-              <button class="hcard hcard--reapify" type="button" data-route="reapify">
-                <span class="hcard-top">
-                  <span class="hcard-icon"><svg class="icon"><use href="#i-music" /></svg></span>
-                  <span class="hcard-kicker">Music</span>
-                </span>
-                <span class="hcard-title">Reapify</span>
-                <span class="hcard-desc">Your library, playlists and synced lyrics.</span>
-                <span class="hcard-art" id="hub-reapify-art" aria-hidden="true"></span>
-                <span class="hcard-cta">
-                  Open Reapify
-                  <svg class="icon icon--sm"><use href="#i-arrow-right" /></svg>
-                </span>
-              </button>
-
-              <button class="hcard hcard--stream" type="button" data-route="stream">
-                <span class="hcard-top">
-                  <span class="hcard-icon"><svg class="icon"><use href="#i-film" /></svg></span>
-                  <span class="hcard-kicker">Video</span>
-                </span>
-                <span class="hcard-title">ReaperStream</span>
-                <span class="hcard-desc">Videos, streams and series.</span>
-                <span class="hcard-art hcard-art--wide" id="hub-stream-art" aria-hidden="true"></span>
-                <span class="hcard-cta">
-                  Open
-                  <svg class="icon icon--sm"><use href="#i-arrow-right" /></svg>
-                </span>
-              </button>
-
-              <button class="hcard hcard--arcade" type="button" data-action="open-arcade">
-                <span class="hcard-top">
-                  <span class="hcard-icon"><svg class="icon"><use href="#i-gamepad" /></svg></span>
-                  <span class="hcard-kicker">Games</span>
-                </span>
-                <span class="hcard-title">Arcade</span>
-                <span class="hcard-desc">PokeSurvivor and more.</span>
-                <span class="hcard-cta">
-                  Play
-                  <svg class="icon icon--sm"><use href="#i-arrow-right" /></svg>
-                </span>
-              </button>
-
-              <button class="hcard hcard--sources" type="button" data-action="open-sources">
-                <span class="hcard-top">
-                  <span class="hcard-icon"><svg class="icon"><use href="#i-plus" /></svg></span>
-                  <span class="hcard-kicker">Library</span>
-                </span>
-                <span class="hcard-title">Add more sources</span>
-                <span class="hcard-desc">Merge another public Drive folder into Reapify.</span>
-                <span class="hcard-cta">
-                  Manage sources
-                  <svg class="icon icon--sm"><use href="#i-arrow-right" /></svg>
-                </span>
-              </button>
-
-              <div class="hcard hcard--library">
-                <span class="hcard-top">
-                  <span class="hcard-icon"><svg class="icon"><use href="#i-library" /></svg></span>
-                  <span class="hcard-kicker">Library</span>
-                </span>
-                <span class="hcard-title">Your library</span>
-                <span class="hcard-stats">
-                  <span><strong id="hub-tracks">—</strong> tracks</span>
-                  <span><strong id="hub-albums">—</strong> albums</span>
-                  <span><strong id="hub-videos">—</strong> videos</span>
-                </span>
-                <a class="hcard-cta" href="#/reapify/library">
-                  Browse
-                  <svg class="icon icon--sm"><use href="#i-arrow-right" /></svg>
-                </a>
-              </div>
-
-              <div class="hcard hcard--recent">
-                <span class="hcard-top">
-                  <span class="hcard-icon"><svg class="icon"><use href="#i-clock" /></svg></span>
-                  <span class="hcard-kicker">Recently added</span>
-                </span>
-                <span class="hcard-title">Fresh in your library</span>
-                <span class="hcard-art hcard-art--grid" id="hub-recent-art" aria-hidden="true"></span>
-                <a class="hcard-cta" href="#/reapify/smart/recent">
-                  See all
-                  <svg class="icon icon--sm"><use href="#i-arrow-right" /></svg>
-                </a>
-              </div>
-            </div>
-
-            <footer class="hub-footer">
-              <span class="hub-footer-sig">Built by <strong>Kryreaper</strong></span>
-              <nav class="hub-footer-links" aria-label="Footer">
-                <button type="button" data-action="about">About</button>
-              </nav>
-            </footer>
-          </div>
-        </div>
-      </div>
-    </section>
-
+  <div id="app">
     <!-- ------------------------------------------------------------------
          REAPIFY
          ------------------------------------------------------------------ -->
@@ -651,96 +449,6 @@
 
       <audio id="rp-audio" preload="metadata"></audio>
     </section>
-
-    <!-- ------------------------------------------------------------------
-         REAPERSTREAM
-         ------------------------------------------------------------------ -->
-    <section class="view stream-scope" id="view-stream" aria-label="ReaperStream">
-      <div class="nf-shell">
-        <aside class="nf-rail" aria-label="ReaperStream navigation">
-          <a class="nf-logo" href="#/hub" data-route="hub">
-            <span class="nf-logo-mark">
-              <svg viewBox="0 0 24 24"><path d="M8 5.2 19 12 8 18.8V5.2Z" /></svg>
-            </span>
-            <span class="nf-logo-text">
-              <span class="nf-logo-name">ReaperStream</span>
-              <span class="nf-logo-sub">Drive theatre</span>
-            </span>
-          </a>
-          <nav class="nf-nav">
-            <button class="nf-nav-item is-active" type="button" data-nf="home">
-              <svg class="icon"><use href="#i-home" /></svg> Home
-            </button>
-            <button class="nf-nav-item" type="button" data-nf="continue">
-              <svg class="icon"><use href="#i-clock" /></svg> Continue watching
-            </button>
-            <button class="nf-nav-item" type="button" data-nf="search">
-              <svg class="icon"><use href="#i-search" /></svg> Search
-            </button>
-          </nav>
-          <div>
-            <div class="nf-rail-group-title">Creators &amp; series</div>
-            <div class="nf-cat-list" id="nf-cats"></div>
-          </div>
-          <div style="margin-top:auto;display:flex;flex-direction:column;gap:8px">
-            <button class="btn btn--tonal btn--sm" type="button" id="nf-sync" style="justify-content:flex-start">
-              <svg class="icon icon--sm"><use href="#i-refresh" /></svg> Sync Drive
-            </button>
-            <a class="btn btn--text btn--sm" href="#/hub" data-route="hub" style="justify-content:flex-start">
-              <svg class="icon icon--sm"><use href="#i-chev-left" /></svg> Back to Hub
-            </a>
-          </div>
-        </aside>
-
-        <main class="nf-main">
-          <header class="nf-topbar">
-            <div class="nf-search">
-              <svg class="icon"><use href="#i-search" /></svg>
-              <input id="nf-search" type="search" placeholder="Search videos, series, creators…" autocomplete="off" spellcheck="false" />
-            </div>
-            <div class="nf-top-actions">
-              <a class="btn btn--outlined btn--sm" href="#/hub" data-route="hub">Exit</a>
-            </div>
-          </header>
-          <nav class="nf-mobile-tabs" aria-label="Sections">
-            <button class="nf-tab is-active" type="button" data-nf="home">Home</button>
-            <button class="nf-tab" type="button" data-nf="continue">Continue</button>
-            <button class="nf-tab" type="button" data-nf="search">Search</button>
-          </nav>
-          <div class="nf-scroll" id="nf-scroll"></div>
-        </main>
-      </div>
-
-      <!-- Theatre mode -->
-      <div class="nf-theater" id="nf-theater" hidden aria-label="Theatre mode">
-        <div class="nf-theater-bar">
-          <button class="sp-round-btn" type="button" data-nf="exit-theater" aria-label="Exit theatre" style="background:rgba(255,255,255,.08)">
-            <svg class="icon"><use href="#i-chev-left" /></svg>
-          </button>
-          <div class="nf-theater-title">
-            <div class="nf-theater-name truncate" id="nf-theater-name">&mdash;</div>
-            <div class="nf-theater-crumb truncate" id="nf-theater-crumb">&mdash;</div>
-          </div>
-          <div class="nf-theater-actions">
-            <button class="btn btn--outlined btn--sm" type="button" id="nf-open-drive">
-              <svg class="icon icon--sm"><use href="#i-external" /></svg> Open in Drive
-            </button>
-          </div>
-        </div>
-        <div class="nf-theater-body">
-          <div class="nf-theater-stage" id="nf-stage"></div>
-          <aside class="nf-theater-side" aria-label="Playlist">
-            <div class="nf-side-head" id="nf-side-head">Up next</div>
-            <div class="nf-side-list" id="nf-side-list"></div>
-            <div class="nf-theater-foot">
-              <button class="btn btn--filled btn--sm" type="button" id="nf-next" style="flex:1">
-                <svg class="icon icon--sm icon--fill"><use href="#i-skip-fwd" /></svg> Next video
-              </button>
-            </div>
-          </aside>
-        </div>
-      </div>
-    </section>
   </div>
 
   <!-- ======================================================================
@@ -754,37 +462,6 @@
   </div>
 
   <!-- ======================================================================
-       Arcade fullscreen
-       ====================================================================== -->
-  <div class="arcade-modal" id="arcade-modal" hidden role="dialog" aria-modal="true" aria-labelledby="arcade-title">
-    <div class="arcade-bar">
-      <button class="sp-round-btn" type="button" data-arcade="exit" aria-label="Exit game" style="background:rgba(255,255,255,.08)">
-        <svg class="icon"><use href="#i-chev-left" /></svg>
-      </button>
-      <div class="arcade-bar-title">
-        <span class="dot"></span>
-        <span id="arcade-title">Arcade</span>
-      </div>
-      <div class="arcade-bar-actions">
-        <button class="btn btn--outlined btn--sm" type="button" data-arcade="reload">
-          <svg class="icon icon--sm"><use href="#i-refresh" /></svg> Reload
-        </button>
-        <button class="btn btn--tonal btn--sm" type="button" data-arcade="newtab">
-          <svg class="icon icon--sm"><use href="#i-external" /></svg> New tab
-        </button>
-        <button class="btn btn--filled btn--sm" type="button" data-arcade="exit">Exit to Hub</button>
-      </div>
-    </div>
-    <div class="arcade-stage">
-      <div class="arcade-loading" id="arcade-loading">
-        <div class="spinner"></div>
-        <span>Summoning the cartridge…</span>
-      </div>
-      <iframe id="arcade-frame" title="Arcade game" allow="autoplay; fullscreen; gamepad; clipboard-write" referrerpolicy="no-referrer-when-downgrade"></iframe>
-    </div>
-  </div>
-
-  <!-- ======================================================================
        Toasts
        ====================================================================== -->
   <div class="toast-stack" id="toast-stack" role="status" aria-live="polite" aria-atomic="false"></div>
@@ -793,11 +470,11 @@
     <div style="position:fixed;inset:0;display:grid;place-items:center;background:#0e1117;color:#e6eaf2;font-family:system-ui,sans-serif;text-align:center;padding:24px;z-index:999">
       <div>
         <h1 style="margin:0 0 8px">JavaScript is required</h1>
-        <p style="margin:0;color:#a7b0c0">ReaperHub decrypts your library in the browser. Enable JavaScript and reload.</p>
+        <p style="margin:0;color:#a7b0c0">Reapify needs JavaScript to play your library. Enable it and reload.</p>
       </div>
     </div>
   </noscript>
 
-  <script type="module" src="./js/app.js?v=20261201l"></script>
+  <script type="module" src="./js/app.js?v=20261201m"></script>
 </body>
 </html>
