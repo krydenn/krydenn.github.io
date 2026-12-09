@@ -46,4 +46,16 @@ python -m http.server 8765 --bind 127.0.0.1
 - If Google shows an "automated queries" page, that is a network-level block.
   Set `window.REAPIFY_API_BASE` in `index.html` to a proxy you control (it must
   return `Access-Control-Allow-Origin`) to route Drive calls through it.
+## Entry point when github.io is blocked
 
+If the network flags `*.github.io`, serve the app through **Google Apps Script**
+(script.google.com): it fetches the page from jsDelivr and returns it from a
+Google host, so the browser never visits github.io.
+
+1. script.google.com -> New project -> paste `apps-script-Code.gs`
+2. Deploy -> New deployment -> Web app (Execute as: Me, Access: Anyone)
+3. Open the `/exec` URL.
+
+`mirror-shell.html` (built by `scripts/build_mirror_shell.py`) is the same page
+for any other static host you control: it loads every asset, the index and the
+packs from `cdn.jsdelivr.net`.
