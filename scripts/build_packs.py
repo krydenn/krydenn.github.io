@@ -88,7 +88,7 @@ def main():
         base = f"https://{args.owner}.github.io/{name}/"
         for original, path, size in pack["files"]:
             key = unicodedata.normalize("NFC", original).lower().strip()
-            urls[key] = base + quote(original, safe="")
+            urls[key] = f"{name}/{quote(original, safe='')}"
 
         if not args.push:
             continue

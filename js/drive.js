@@ -449,7 +449,13 @@ class DriveClient {
     const name = String(track.fileName || '');
     if (!name) return null;
     const key = name.normalize('NFC').toLowerCase().trim();
-    return this._packUrls[key] || null;
+    const entry = this._packUrls[key];
+    if (!entry) return null;
+    if (/^https?:/i.test(entry)) return entry;
+    // Host-relative: the packs live under whichever github.io account serves
+    // the app, so moving accounts never requires rewriting the manifest.
+    const base = (typeof window !== 'undefined' && window.REAPIFY_PACK_BASE) || location.origin;
+    return `${String(base).replace(/\/$/, '')}/${entry}`;
   }
 
   /** Fetch a pack file (same origin) as a blob. */
