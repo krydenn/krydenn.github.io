@@ -304,7 +304,7 @@ function applyRoute() {
   const parts = routeSegments();
   const rest = parts[0] === 'reapify' ? parts.slice(1) : [];
   if (parts[0] !== 'reapify') {
-    history.replaceState(null, '', '#/reapify');
+    history.replaceState(null, '', `${location.pathname}${location.search}#/reapify`);
   }
   $$('.view').forEach((view) => view.classList.toggle('is-active', view.id === 'view-reapify'));
   reapify.applyRoute(rest);
@@ -353,7 +353,7 @@ async function boot() {
   bindGlobal();
 
   if (!String(window.location.hash || '').startsWith('#/reapify')) {
-    history.replaceState(null, '', '#/reapify');
+    history.replaceState(null, '', `${location.pathname}${location.search}#/reapify`);
   }
   applyRoute();
 
