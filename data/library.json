@@ -1,7 +1,7 @@
 {
 "version": 6,
 "rootFolderId": "1rRAIhZZiqPc_f1TcbIQ-R11tDl0RRV2L",
-"fetchedAt": 1796700910177,
+"fetchedAt": 1798463376934,
 "elapsedMs": 4922,
 "sources": [],
 "music": {
@@ -1438,7 +1438,8 @@
 "1t1dO_XbVuseSeOqBya7aULCCzdNGf2t7",
 "1O4LetBWmVbeUxDKqg-JXpaVnxg7ESL3-",
 "16CGAv6n6oPl146i1TIEBMgJ6OfA9667-",
-"1krOBSRV7AkijPkrpAK2Q4Uq_zbffkXCe"
+"1krOBSRV7AkijPkrpAK2Q4Uq_zbffkXCe",
+"local_c5a1ccdec25f58ff303d0d1a"
 ],
 "imageIds": [],
 "folderPath": ""
@@ -3365,7 +3366,8 @@
 "virtual": true,
 "trackIds": [
 "1niq0GXcsWjNoTS_ZF_Eq5A6mfNAbpy3q",
-"12m7cYKJmh1Zik9IGMD2HmTcj7_nAGu3S"
+"12m7cYKJmh1Zik9IGMD2HmTcj7_nAGu3S",
+"local_3c35427c65ac63cd5620b8d4"
 ],
 "imageIds": [],
 "folderPath": ""
@@ -3839,7 +3841,8 @@
 "virtual": true,
 "trackIds": [
 "1AAPT6K-YVkMRTcUIEI5d51Wew0jNbFQw",
-"1BGv_H0SDEqvqQRo6nTturKCkLIVnULh4"
+"1BGv_H0SDEqvqQRo6nTturKCkLIVnULh4",
+"local_a4dac0c3dd36537b66b0afa2"
 ],
 "imageIds": [],
 "folderPath": ""
@@ -4094,7 +4097,8 @@
 "1hKhEbo9fwxorJDOCVA9l5Qv7vXTR74SN",
 "1K9qDzJSZMLIztqCt6PRYBFeSZzwbNdop",
 "1K9b-j9k2WLEH7wqMn6eeTe17tPWGCVG0",
-"1QqUKQlf8QGPSHCkepNSXJHwLhjueao6f"
+"1QqUKQlf8QGPSHCkepNSXJHwLhjueao6f",
+"local_cf121f2bcf5309a6686211f3"
 ],
 "imageIds": [],
 "folderPath": ""
@@ -4791,7 +4795,9 @@
 "virtual": true,
 "trackIds": [
 "13FfjpC5OxhwFmUWStjXG7fESMHdGyLFL",
-"1yJwXI6Wg3t2pvxu6tG8kfO2tB7unfCZ-"
+"1yJwXI6Wg3t2pvxu6tG8kfO2tB7unfCZ-",
+"local_832553dca5b3449bc19adaf4",
+"local_c576062210008cff3d8b6db3"
 ],
 "imageIds": [],
 "folderPath": ""
@@ -6199,6 +6205,296 @@
 "virtual": true,
 "trackIds": [
 "1RNMvbypROvJBA9A4HdwMNxcHaUlkiyXH"
+],
+"imageIds": [],
+"folderPath": ""
+},
+{
+"id": "flat_45919e33",
+"name": "will.i.am",
+"artistName": "will.i.am",
+"artistId": "",
+"virtual": true,
+"trackIds": [
+"local_c53506af2315e39baa26b4bf"
+],
+"imageIds": [],
+"folderPath": ""
+},
+{
+"id": "flat_b25abeaf",
+"name": "OMI",
+"artistName": "OMI",
+"artistId": "",
+"virtual": true,
+"trackIds": [
+"local_c8692b1a2e96ae7887fbccde"
+],
+"imageIds": [],
+"folderPath": ""
+},
+{
+"id": "flat_6a2be896",
+"name": "Kesha",
+"artistName": "Kesha",
+"artistId": "",
+"virtual": true,
+"trackIds": [
+"local_e8dd23182e0a0848bd9351bc"
+],
+"imageIds": [],
+"folderPath": ""
+},
+{
+"id": "flat_6fbf8d3d",
+"name": "Tove Lo",
+"artistName": "Tove Lo",
+"artistId": "",
+"virtual": true,
+"trackIds": [
+"local_bcb881302a6969963f2204b3"
+],
+"imageIds": [],
+"folderPath": ""
+},
+{
+"id": "flat_55f63c14",
+"name": "David Guetta",
+"artistName": "David Guetta",
+"artistId": "",
+"virtual": true,
+"trackIds": [
+"local_10bf24e935f775cb93d1c9f1"
+],
+"imageIds": [],
+"folderPath": ""
+},
+{
+"id": "flat_8ff76472",
+"name": "Olly Alexander",
+"artistName": "Olly Alexander",
+"artistId": "",
+"virtual": true,
+"trackIds": [
+"local_84eb9ff444053a2eae7d97af"
+],
+"imageIds": [],
+"folderPath": ""
+},
+{
+"id": "flat_407bb1d5",
+"name": "Nicki Minaj",
+"artistName": "Nicki Minaj",
+"artistId": "",
+"virtual": true,
+"trackIds": [
+"local_f8a3f62dad61b55df648bf9b"
+],
+"imageIds": [],
+"folderPath": ""
+},
+{
+"id": "flat_976993ac",
+"name": "Wilfrido Vargas",
+"artistName": "Wilfrido Vargas",
+"artistId": "",
+"virtual": true,
+"trackIds": [
+"local_4faae0ec219ed8da205efbe4"
+],
+"imageIds": [],
+"folderPath": ""
+},
+{
+"id": "flat_c7c1fbf1",
+"name": "Cheo Feliciano",
+"artistName": "Cheo Feliciano",
+"artistId": "",
+"virtual": true,
+"trackIds": [
+"local_ec1a234046c68a9f20853af5"
+],
+"imageIds": [],
+"folderPath": ""
+},
+{
+"id": "flat_1595d08c",
+"name": "Celia Cruz",
+"artistName": "Celia Cruz",
+"artistId": "",
+"virtual": true,
+"trackIds": [
+"local_4ad776168c52e52d89eba13b",
+"local_85cdb7817b1f829e2d4e0a48"
+],
+"imageIds": [],
+"folderPath": ""
+},
+{
+"id": "flat_d951e216",
+"name": "Roberto Torres",
+"artistName": "Roberto Torres",
+"artistId": "",
+"virtual": true,
+"trackIds": [
+"local_65e1b0fe19d001a31b16dd37"
+],
+"imageIds": [],
+"folderPath": ""
+},
+{
+"id": "flat_12995fa5",
+"name": "Pete El Conde Rodriguez",
+"artistName": "Pete El Conde Rodriguez",
+"artistId": "",
+"virtual": true,
+"trackIds": [
+"local_4de47247702233e2de500477"
+],
+"imageIds": [],
+"folderPath": ""
+},
+{
+"id": "flat_1a58e3c7",
+"name": "Cachao",
+"artistName": "Cachao",
+"artistId": "",
+"virtual": true,
+"trackIds": [
+"local_02d740725c08dd86d9927f66"
+],
+"imageIds": [],
+"folderPath": ""
+},
+{
+"id": "flat_82e2265f",
+"name": "Jossie Esteban",
+"artistName": "Jossie Esteban",
+"artistId": "",
+"virtual": true,
+"trackIds": [
+"local_e94facd3934c8d868c9aa01f"
+],
+"imageIds": [],
+"folderPath": ""
+},
+{
+"id": "flat_04192f62",
+"name": "Hansel Y Raul",
+"artistName": "Hansel Y Raul",
+"artistId": "",
+"virtual": true,
+"trackIds": [
+"local_1e2ea37180aec4facf83a7a2"
+],
+"imageIds": [],
+"folderPath": ""
+},
+{
+"id": "flat_c0040ac1",
+"name": "Charlie Palmieri",
+"artistName": "Charlie Palmieri",
+"artistId": "",
+"virtual": true,
+"trackIds": [
+"local_bcf8a459a7b43b8f7c5a8066"
+],
+"imageIds": [],
+"folderPath": ""
+},
+{
+"id": "flat_1a08aba8",
+"name": "Rubén Blades",
+"artistName": "Rubén Blades",
+"artistId": "",
+"virtual": true,
+"trackIds": [
+"local_dde80d77adca645d7debd5b3"
+],
+"imageIds": [],
+"folderPath": ""
+},
+{
+"id": "flat_bfcf5964",
+"name": "Gloria Estefan",
+"artistName": "Gloria Estefan",
+"artistId": "",
+"virtual": true,
+"trackIds": [
+"local_c0dc81e5696a10612231e4df"
+],
+"imageIds": [],
+"folderPath": ""
+},
+{
+"id": "flat_9ba1873e",
+"name": "El Gran Combo De Puerto Rico",
+"artistName": "El Gran Combo De Puerto Rico",
+"artistId": "",
+"virtual": true,
+"trackIds": [
+"local_837a55147ac92f292926b343"
+],
+"imageIds": [],
+"folderPath": ""
+},
+{
+"id": "flat_69f6e293",
+"name": "José Luis Rodríguez",
+"artistName": "José Luis Rodríguez",
+"artistId": "",
+"virtual": true,
+"trackIds": [
+"local_8220b5e610e05ba451669dd2"
+],
+"imageIds": [],
+"folderPath": ""
+},
+{
+"id": "flat_557f2a85",
+"name": "Héctor Lavoe",
+"artistName": "Héctor Lavoe",
+"artistId": "",
+"virtual": true,
+"trackIds": [
+"local_c2a3e769d84f4f28993b9a91"
+],
+"imageIds": [],
+"folderPath": ""
+},
+{
+"id": "flat_8cd7e86a",
+"name": "Beny Moré",
+"artistName": "Beny Moré",
+"artistId": "",
+"virtual": true,
+"trackIds": [
+"local_b73b3beead771891b99c3db8"
+],
+"imageIds": [],
+"folderPath": ""
+},
+{
+"id": "flat_65fd73d7",
+"name": "Willy Chirino",
+"artistName": "Willy Chirino",
+"artistId": "",
+"virtual": true,
+"trackIds": [
+"local_78da71b21ebe6722b77fe621",
+"local_4b0520b08e8866c1349e0c95"
+],
+"imageIds": [],
+"folderPath": ""
+},
+{
+"id": "flat_c8385c6b",
+"name": "Banda Blanca",
+"artistName": "Banda Blanca",
+"artistId": "",
+"virtual": true,
+"trackIds": [
+"local_a1686f3581fff12245586b74"
 ],
 "imageIds": [],
 "folderPath": ""
@@ -26451,6 +26747,550 @@
 "ext": "flac",
 "durationMs": 0,
 "imageIds": []
+},
+{
+"id": "local_c53506af2315e39baa26b4bf",
+"fileName": "#thatPOWER - will.i.am, Justin Bieber.opus",
+"name": "#thatPOWER",
+"title": "#thatPOWER",
+"artistName": "will.i.am",
+"albumId": "flat_45919e33",
+"albumName": "will.i.am",
+"artistId": "",
+"mimeType": "audio/ogg",
+"size": 5363136,
+"createdTime": "2026-12-28T06:07:18.815Z",
+"trackNo": 0,
+"ext": "opus",
+"durationMs": 0,
+"imageIds": []
+},
+{
+"id": "local_a4dac0c3dd36537b66b0afa2",
+"fileName": "Adventure of a Lifetime - Coldplay.opus",
+"name": "Adventure of a Lifetime",
+"title": "Adventure of a Lifetime",
+"artistName": "Coldplay",
+"albumId": "flat_e4463df0",
+"albumName": "Coldplay",
+"artistId": "",
+"mimeType": "audio/ogg",
+"size": 6554960,
+"createdTime": "2026-12-28T06:07:25.173Z",
+"trackNo": 0,
+"ext": "opus",
+"durationMs": 0,
+"imageIds": []
+},
+{
+"id": "local_c8692b1a2e96ae7887fbccde",
+"fileName": "Cheerleader (Felix Jaehn Remix) - Radio Edit - OMI, felix jaehn.opus",
+"name": "Cheerleader (Felix Jaehn Remix) - Radio Edit",
+"title": "Cheerleader (Felix Jaehn Remix) - Radio Edit",
+"artistName": "OMI",
+"albumId": "flat_b25abeaf",
+"albumName": "OMI",
+"artistId": "",
+"mimeType": "audio/ogg",
+"size": 4051054,
+"createdTime": "2026-12-28T06:07:28.497Z",
+"trackNo": 0,
+"ext": "opus",
+"durationMs": 0,
+"imageIds": []
+},
+{
+"id": "local_e8dd23182e0a0848bd9351bc",
+"fileName": "Die Young - Kesha.m4a",
+"name": "Die Young",
+"title": "Die Young",
+"artistName": "Kesha",
+"albumId": "flat_6a2be896",
+"albumName": "Kesha",
+"artistId": "",
+"mimeType": "audio/mp4",
+"size": 5327345,
+"createdTime": "2026-12-28T06:07:21.931Z",
+"trackNo": 0,
+"ext": "m4a",
+"durationMs": 0,
+"imageIds": []
+},
+{
+"id": "local_bcb881302a6969963f2204b3",
+"fileName": "Habits (Stay High) - Tove Lo.m4a",
+"name": "Habits (Stay High)",
+"title": "Habits (Stay High)",
+"artistName": "Tove Lo",
+"albumId": "flat_6fbf8d3d",
+"albumName": "Tove Lo",
+"artistId": "",
+"mimeType": "audio/mp4",
+"size": 9093995,
+"createdTime": "2026-12-28T06:08:49.276Z",
+"trackNo": 0,
+"ext": "m4a",
+"durationMs": 0,
+"imageIds": []
+},
+{
+"id": "local_10bf24e935f775cb93d1c9f1",
+"fileName": "Hey Mama (feat. Nicki Minaj, Bebe Rexha & Afrojack) - David Guetta, AFROJACK, Bebe Rexha, Nicki Minaj.m4a",
+"name": "Hey Mama (feat. Nicki Minaj, Bebe Rexha & Afrojack)",
+"title": "Hey Mama (feat. Nicki Minaj, Bebe Rexha & Afrojack)",
+"artistName": "David Guetta",
+"albumId": "flat_55f63c14",
+"albumName": "David Guetta",
+"artistId": "",
+"mimeType": "audio/mp4",
+"size": 8303683,
+"createdTime": "2026-12-28T06:08:26.416Z",
+"trackNo": 0,
+"ext": "m4a",
+"durationMs": 0,
+"imageIds": []
+},
+{
+"id": "local_832553dca5b3449bc19adaf4",
+"fileName": "How Deep Is Your Love - Calvin Harris, Disciples.m4a",
+"name": "How Deep Is Your Love",
+"title": "How Deep Is Your Love",
+"artistName": "Calvin Harris",
+"albumId": "flat_90373e60",
+"albumName": "Calvin Harris",
+"artistId": "",
+"mimeType": "audio/mp4",
+"size": 8582808,
+"createdTime": "2026-12-28T06:08:04.316Z",
+"trackNo": 0,
+"ext": "m4a",
+"durationMs": 0,
+"imageIds": []
+},
+{
+"id": "local_84eb9ff444053a2eae7d97af",
+"fileName": "King - Olly Alexander (Years & Years).m4a",
+"name": "King",
+"title": "King",
+"artistName": "Olly Alexander",
+"albumId": "flat_8ff76472",
+"albumName": "Olly Alexander",
+"artistId": "",
+"mimeType": "audio/mp4",
+"size": 8915107,
+"createdTime": "2026-12-28T06:08:12.967Z",
+"trackNo": 0,
+"ext": "m4a",
+"durationMs": 0,
+"imageIds": []
+},
+{
+"id": "local_3c35427c65ac63cd5620b8d4",
+"fileName": "Maps - Maroon 5.opus",
+"name": "Maps",
+"title": "Maps",
+"artistName": "Maroon 5",
+"albumId": "flat_2e7f907b",
+"albumName": "Maroon 5",
+"artistId": "",
+"mimeType": "audio/ogg",
+"size": 3733791,
+"createdTime": "2026-12-28T06:08:30.126Z",
+"trackNo": 0,
+"ext": "opus",
+"durationMs": 0,
+"imageIds": []
+},
+{
+"id": "local_c5a1ccdec25f58ff303d0d1a",
+"fileName": "Sorry - Justin Bieber.m4a",
+"name": "Sorry",
+"title": "Sorry",
+"artistName": "Justin Bieber",
+"albumId": "flat_998dd486",
+"albumName": "Justin Bieber",
+"artistId": "",
+"mimeType": "audio/mp4",
+"size": 8562604,
+"createdTime": "2026-12-28T06:09:03.975Z",
+"trackNo": 0,
+"ext": "m4a",
+"durationMs": 0,
+"imageIds": []
+},
+{
+"id": "local_f8a3f62dad61b55df648bf9b",
+"fileName": "Starships - Nicki Minaj.opus",
+"name": "Starships",
+"title": "Starships",
+"artistName": "Nicki Minaj",
+"albumId": "flat_407bb1d5",
+"albumName": "Nicki Minaj",
+"artistId": "",
+"mimeType": "audio/ogg",
+"size": 3883726,
+"createdTime": "2026-12-28T06:07:12.450Z",
+"trackNo": 0,
+"ext": "opus",
+"durationMs": 0,
+"imageIds": []
+},
+{
+"id": "local_c576062210008cff3d8b6db3",
+"fileName": "Summer - Calvin Harris.opus",
+"name": "Summer",
+"title": "Summer",
+"artistName": "Calvin Harris",
+"albumId": "flat_90373e60",
+"albumName": "Calvin Harris",
+"artistId": "",
+"mimeType": "audio/ogg",
+"size": 4548128,
+"createdTime": "2026-12-28T06:09:09.571Z",
+"trackNo": 0,
+"ext": "opus",
+"durationMs": 0,
+"imageIds": []
+},
+{
+"id": "local_cf121f2bcf5309a6686211f3",
+"fileName": "Where Have You Been - Rihanna.opus",
+"name": "Where Have You Been",
+"title": "Where Have You Been",
+"artistName": "Rihanna",
+"albumId": "flat_c66e2569",
+"albumName": "Rihanna",
+"artistId": "",
+"mimeType": "audio/ogg",
+"size": 5180065,
+"createdTime": "2026-12-28T06:08:35.014Z",
+"trackNo": 0,
+"ext": "opus",
+"durationMs": 0,
+"imageIds": []
+},
+{
+"id": "local_4faae0ec219ed8da205efbe4",
+"fileName": "Abusadora...! - Wilfrido Vargas, Sandy Reyes.m4a",
+"name": "Abusadora...!",
+"title": "Abusadora...!",
+"artistName": "Wilfrido Vargas",
+"albumId": "flat_976993ac",
+"albumName": "Wilfrido Vargas",
+"artistId": "",
+"mimeType": "audio/mp4",
+"size": 5716724,
+"createdTime": "2026-11-30T04:39:55.731Z",
+"trackNo": 0,
+"ext": "m4a",
+"durationMs": 0,
+"imageIds": []
+},
+{
+"id": "local_ec1a234046c68a9f20853af5",
+"fileName": "Anacaona - Remastered 2025 - Cheo Feliciano.opus",
+"name": "Anacaona - Remastered 2025",
+"title": "Anacaona - Remastered 2025",
+"artistName": "Cheo Feliciano",
+"albumId": "flat_c7c1fbf1",
+"albumName": "Cheo Feliciano",
+"artistId": "",
+"mimeType": "audio/ogg",
+"size": 5835429,
+"createdTime": "2026-11-30T04:39:52.101Z",
+"trackNo": 0,
+"ext": "opus",
+"durationMs": 0,
+"imageIds": []
+},
+{
+"id": "local_4ad776168c52e52d89eba13b",
+"fileName": "Bemba Colorá - Celia Cruz.opus",
+"name": "Bemba Colorá",
+"title": "Bemba Colorá",
+"artistName": "Celia Cruz",
+"albumId": "flat_1595d08c",
+"albumName": "Celia Cruz",
+"artistId": "",
+"mimeType": "audio/ogg",
+"size": 4347016,
+"createdTime": "2026-11-30T04:39:45.564Z",
+"trackNo": 0,
+"ext": "opus",
+"durationMs": 0,
+"imageIds": []
+},
+{
+"id": "local_85cdb7817b1f829e2d4e0a48",
+"fileName": "Besito de Coco - Remastered 2026 - Celia Cruz, Johnny Pacheco, Justo Betancourt, Papo Lucca.m4a",
+"name": "Besito de Coco - Remastered 2026",
+"title": "Besito de Coco - Remastered 2026",
+"artistName": "Celia Cruz",
+"albumId": "flat_1595d08c",
+"albumName": "Celia Cruz",
+"artistId": "",
+"mimeType": "audio/mp4",
+"size": 7615018,
+"createdTime": "2026-11-30T04:39:39.400Z",
+"trackNo": 0,
+"ext": "m4a",
+"durationMs": 0,
+"imageIds": []
+},
+{
+"id": "local_65e1b0fe19d001a31b16dd37",
+"fileName": "Caballo Viejo - Roberto Torres, Charanga Vallenata.opus",
+"name": "Caballo Viejo",
+"title": "Caballo Viejo",
+"artistName": "Roberto Torres",
+"albumId": "flat_d951e216",
+"albumName": "Roberto Torres",
+"artistId": "",
+"mimeType": "audio/ogg",
+"size": 9417861,
+"createdTime": "2026-11-30T04:39:57.912Z",
+"trackNo": 0,
+"ext": "opus",
+"durationMs": 0,
+"imageIds": []
+},
+{
+"id": "local_4de47247702233e2de500477",
+"fileName": "Catalina la O - Remastered 2026 - Pete El Conde Rodriguez.m4a",
+"name": "Catalina la O - Remastered 2026",
+"title": "Catalina la O - Remastered 2026",
+"artistName": "Pete El Conde Rodriguez",
+"albumId": "flat_12995fa5",
+"albumName": "Pete El Conde Rodriguez",
+"artistId": "",
+"mimeType": "audio/mp4",
+"size": 13264607,
+"createdTime": "2026-12-02T00:29:49.403Z",
+"trackNo": 0,
+"ext": "m4a",
+"durationMs": 0,
+"imageIds": []
+},
+{
+"id": "local_02d740725c08dd86d9927f66",
+"fileName": "Descarga Cubana - Cachao.m4a",
+"name": "Descarga Cubana",
+"title": "Descarga Cubana",
+"artistName": "Cachao",
+"albumId": "flat_1a58e3c7",
+"albumName": "Cachao",
+"artistId": "",
+"mimeType": "audio/mp4",
+"size": 4703494,
+"createdTime": "2026-11-30T04:44:39.877Z",
+"trackNo": 0,
+"ext": "m4a",
+"durationMs": 0,
+"imageIds": []
+},
+{
+"id": "local_e94facd3934c8d868c9aa01f",
+"fileName": "El Tiguerón - Jossie Esteban, La Patrulla 15.opus",
+"name": "El Tiguerón",
+"title": "El Tiguerón",
+"artistName": "Jossie Esteban",
+"albumId": "flat_82e2265f",
+"albumName": "Jossie Esteban",
+"artistId": "",
+"mimeType": "audio/ogg",
+"size": 6079905,
+"createdTime": "2026-11-30T04:44:48.227Z",
+"trackNo": 0,
+"ext": "opus",
+"durationMs": 0,
+"imageIds": []
+},
+{
+"id": "local_1e2ea37180aec4facf83a7a2",
+"fileName": "Kuku-Cha Ku-Cha - Hansel Y Raul.opus",
+"name": "Kuku-Cha Ku-Cha",
+"title": "Kuku-Cha Ku-Cha",
+"artistName": "Hansel Y Raul",
+"albumId": "flat_04192f62",
+"albumName": "Hansel Y Raul",
+"artistId": "",
+"mimeType": "audio/ogg",
+"size": 5528008,
+"createdTime": "2026-12-02T00:29:34.797Z",
+"trackNo": 0,
+"ext": "opus",
+"durationMs": 0,
+"imageIds": []
+},
+{
+"id": "local_bcf8a459a7b43b8f7c5a8066",
+"fileName": "La Hija De Lola - Charlie Palmieri.opus",
+"name": "La Hija De Lola",
+"title": "La Hija De Lola",
+"artistName": "Charlie Palmieri",
+"albumId": "flat_c0040ac1",
+"albumName": "Charlie Palmieri",
+"artistId": "",
+"mimeType": "audio/ogg",
+"size": 3330968,
+"createdTime": "2026-11-30T04:44:42.417Z",
+"trackNo": 0,
+"ext": "opus",
+"durationMs": 0,
+"imageIds": []
+},
+{
+"id": "local_dde80d77adca645d7debd5b3",
+"fileName": "Ligia Elena - Rubén Blades, Willie Colón.m4a",
+"name": "Ligia Elena",
+"title": "Ligia Elena",
+"artistName": "Rubén Blades",
+"albumId": "flat_1a08aba8",
+"albumName": "Rubén Blades",
+"artistId": "",
+"mimeType": "audio/mp4",
+"size": 3979087,
+"createdTime": "2026-11-30T04:44:38.064Z",
+"trackNo": 0,
+"ext": "m4a",
+"durationMs": 0,
+"imageIds": []
+},
+{
+"id": "local_c0dc81e5696a10612231e4df",
+"fileName": "Mi Tierra - Gloria Estefan.opus",
+"name": "Mi Tierra",
+"title": "Mi Tierra",
+"artistName": "Gloria Estefan",
+"albumId": "flat_bfcf5964",
+"albumName": "Gloria Estefan",
+"artistId": "",
+"mimeType": "audio/ogg",
+"size": 5440397,
+"createdTime": "2026-11-30T04:44:41.317Z",
+"trackNo": 0,
+"ext": "opus",
+"durationMs": 0,
+"imageIds": []
+},
+{
+"id": "local_837a55147ac92f292926b343",
+"fileName": "No Hay Cama Pa' Tanta Gente - El Gran Combo De Puerto Rico.m4a",
+"name": "No Hay Cama Pa' Tanta Gente",
+"title": "No Hay Cama Pa' Tanta Gente",
+"artistName": "El Gran Combo De Puerto Rico",
+"albumId": "flat_9ba1873e",
+"albumName": "El Gran Combo De Puerto Rico",
+"artistId": "",
+"mimeType": "audio/mp4",
+"size": 12292417,
+"createdTime": "2026-12-02T00:29:37.838Z",
+"trackNo": 0,
+"ext": "m4a",
+"durationMs": 0,
+"imageIds": []
+},
+{
+"id": "local_8220b5e610e05ba451669dd2",
+"fileName": "Pavo Real - José Luis Rodríguez.opus",
+"name": "Pavo Real",
+"title": "Pavo Real",
+"artistName": "José Luis Rodríguez",
+"albumId": "flat_69f6e293",
+"albumName": "José Luis Rodríguez",
+"artistId": "",
+"mimeType": "audio/ogg",
+"size": 3841656,
+"createdTime": "2026-12-02T00:29:31.892Z",
+"trackNo": 0,
+"ext": "opus",
+"durationMs": 0,
+"imageIds": []
+},
+{
+"id": "local_c2a3e769d84f4f28993b9a91",
+"fileName": "Periódico de Ayer - Remastered 2024 - Héctor Lavoe.m4a",
+"name": "Periódico de Ayer - Remastered 2024",
+"title": "Periódico de Ayer - Remastered 2024",
+"artistName": "Héctor Lavoe",
+"albumId": "flat_557f2a85",
+"albumName": "Héctor Lavoe",
+"artistId": "",
+"mimeType": "audio/mp4",
+"size": 5184751,
+"createdTime": "2026-11-30T04:44:38.320Z",
+"trackNo": 0,
+"ext": "m4a",
+"durationMs": 0,
+"imageIds": []
+},
+{
+"id": "local_b73b3beead771891b99c3db8",
+"fileName": "Que Bueno Baila Usted - Beny Moré.opus",
+"name": "Que Bueno Baila Usted",
+"title": "Que Bueno Baila Usted",
+"artistName": "Beny Moré",
+"albumId": "flat_8cd7e86a",
+"albumName": "Beny Moré",
+"artistId": "",
+"mimeType": "audio/ogg",
+"size": 3030970,
+"createdTime": "2026-11-30T04:39:38.894Z",
+"trackNo": 0,
+"ext": "opus",
+"durationMs": 0,
+"imageIds": []
+},
+{
+"id": "local_78da71b21ebe6722b77fe621",
+"fileName": "Que Viva Chango - Willy Chirino.opus",
+"name": "Que Viva Chango",
+"title": "Que Viva Chango",
+"artistName": "Willy Chirino",
+"albumId": "flat_65fd73d7",
+"albumName": "Willy Chirino",
+"artistId": "",
+"mimeType": "audio/ogg",
+"size": 6007742,
+"createdTime": "2026-11-30T04:39:51.060Z",
+"trackNo": 0,
+"ext": "opus",
+"durationMs": 0,
+"imageIds": []
+},
+{
+"id": "local_a1686f3581fff12245586b74",
+"fileName": "Sopa de Caracol - Banda Blanca.opus",
+"name": "Sopa de Caracol",
+"title": "Sopa de Caracol",
+"artistName": "Banda Blanca",
+"albumId": "flat_c8385c6b",
+"albumName": "Banda Blanca",
+"artistId": "",
+"mimeType": "audio/ogg",
+"size": 5854841,
+"createdTime": "2026-11-30T04:44:43.246Z",
+"trackNo": 0,
+"ext": "opus",
+"durationMs": 0,
+"imageIds": []
+},
+{
+"id": "local_4b0520b08e8866c1349e0c95",
+"fileName": "Soy Guajiro - Willy Chirino.opus",
+"name": "Soy Guajiro",
+"title": "Soy Guajiro",
+"artistName": "Willy Chirino",
+"albumId": "flat_65fd73d7",
+"albumName": "Willy Chirino",
+"artistId": "",
+"mimeType": "audio/ogg",
+"size": 6249967,
+"createdTime": "2026-11-30T04:40:00.295Z",
+"trackNo": 0,
+"ext": "opus",
+"durationMs": 0,
+"imageIds": []
 }
 ],
 "playlists": [
@@ -26512,6 +27352,31 @@
 "1f0MwsJqCNwBq73sq-nBlfyKKQg5JZqCq",
 "10ZR3YmvdgcpBFx2rz9gOiDrNokx_zLzz",
 "1wECejlXOF47Su8A0oyOemOvW-IScakM2"
+]
+},
+{
+"id": "dp_local_09afbad66ba34b4b1e86e844",
+"name": "#TBON2016",
+"sourceId": "dp_local_09afbad66ba34b4b1e86e844",
+"kind": "folder",
+"coverImageId": null,
+"trackIds": [
+"local_c53506af2315e39baa26b4bf",
+"local_a4dac0c3dd36537b66b0afa2",
+"local_c8692b1a2e96ae7887fbccde",
+"local_e8dd23182e0a0848bd9351bc",
+"local_bcb881302a6969963f2204b3",
+"local_10bf24e935f775cb93d1c9f1",
+"local_832553dca5b3449bc19adaf4",
+"local_84eb9ff444053a2eae7d97af",
+"local_3c35427c65ac63cd5620b8d4",
+"1qtipSmP2OHEQaBjhyE4hwJks5VCUeK_1",
+"local_c5a1ccdec25f58ff303d0d1a",
+"local_f8a3f62dad61b55df648bf9b",
+"local_c576062210008cff3d8b6db3",
+"1myxrYDB3GAzUTjwJQQxmouYAZn3w0fVC",
+"11GfXCfwyMBUc2HA_lJXXIPNNJJFYafZ1",
+"local_cf121f2bcf5309a6686211f3"
 ]
 },
 {
@@ -27305,6 +28170,36 @@
 "1LEgrry1fxoiiKUztchd3GhDLIs-3cli-",
 "12ZmXmEzuQWMn-X4gDjWF_i8zA4Rz_fut",
 "1JZhoC92EvWCaLebYkwE4LG19rcRKv7s3"
+]
+},
+{
+"id": "dp_local_d8f4b7a99fb4fdb7372671da",
+"name": "GTAVI Radio Radio La Ola",
+"sourceId": "dp_local_d8f4b7a99fb4fdb7372671da",
+"kind": "folder",
+"coverImageId": null,
+"trackIds": [
+"local_4faae0ec219ed8da205efbe4",
+"local_ec1a234046c68a9f20853af5",
+"local_4ad776168c52e52d89eba13b",
+"local_85cdb7817b1f829e2d4e0a48",
+"local_65e1b0fe19d001a31b16dd37",
+"local_4de47247702233e2de500477",
+"local_02d740725c08dd86d9927f66",
+"local_e94facd3934c8d868c9aa01f",
+"local_1e2ea37180aec4facf83a7a2",
+"1DyiqZj1YgqIv3D0mSfHnfGgXWniyACtO",
+"local_bcf8a459a7b43b8f7c5a8066",
+"local_dde80d77adca645d7debd5b3",
+"local_c0dc81e5696a10612231e4df",
+"local_837a55147ac92f292926b343",
+"local_8220b5e610e05ba451669dd2",
+"local_c2a3e769d84f4f28993b9a91",
+"local_b73b3beead771891b99c3db8",
+"local_78da71b21ebe6722b77fe621",
+"local_a1686f3581fff12245586b74",
+"local_4b0520b08e8866c1349e0c95",
+"1L3uggiaItdI3XEk-hJn50XJ41UfDo9LD"
 ]
 },
 {

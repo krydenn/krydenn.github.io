@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_sync": "2026-12-08T03:51:04Z",
+  "last_sync": "2026-12-28T13:12:39Z",
   "albums": {
     "flat_0005a260": {
       "artist": "Irvin",
@@ -3828,6 +3828,174 @@
       "cover": "assets/covers/flat_1fe312d1.jpg",
       "source": "itunes",
       "updated_at": "2026-12-08T03:51:03Z"
+    },
+    "flat_45919e33": {
+      "artist": "will.i.am",
+      "album": "will.i.am",
+      "cover": "assets/covers/flat_45919e33.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:12:10Z"
+    },
+    "flat_b25abeaf": {
+      "artist": "OMI",
+      "album": "OMI",
+      "cover": "assets/covers/flat_b25abeaf.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:12:11Z"
+    },
+    "flat_6a2be896": {
+      "artist": "Kesha",
+      "album": "Kesha",
+      "cover": "assets/covers/flat_6a2be896.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:12:13Z"
+    },
+    "flat_6fbf8d3d": {
+      "artist": "Tove Lo",
+      "album": "Tove Lo",
+      "cover": "assets/covers/flat_6fbf8d3d.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:12:14Z"
+    },
+    "flat_55f63c14": {
+      "artist": "David Guetta",
+      "album": "David Guetta",
+      "cover": "assets/covers/flat_55f63c14.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:12:15Z"
+    },
+    "flat_8ff76472": {
+      "artist": "Olly Alexander",
+      "album": "Olly Alexander",
+      "cover": "assets/covers/flat_8ff76472.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:12:16Z"
+    },
+    "flat_407bb1d5": {
+      "artist": "Nicki Minaj",
+      "album": "Nicki Minaj",
+      "cover": "assets/covers/flat_407bb1d5.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:12:17Z"
+    },
+    "flat_976993ac": {
+      "artist": "Wilfrido Vargas",
+      "album": "Wilfrido Vargas",
+      "cover": "assets/covers/flat_976993ac.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:12:19Z"
+    },
+    "flat_c7c1fbf1": {
+      "artist": "Cheo Feliciano",
+      "album": "Cheo Feliciano",
+      "cover": "assets/covers/flat_c7c1fbf1.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:12:20Z"
+    },
+    "flat_1595d08c": {
+      "artist": "Celia Cruz",
+      "album": "Celia Cruz",
+      "cover": "assets/covers/flat_1595d08c.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:12:21Z"
+    },
+    "flat_d951e216": {
+      "artist": "Roberto Torres",
+      "album": "Roberto Torres",
+      "cover": "assets/covers/flat_d951e216.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:12:22Z"
+    },
+    "flat_12995fa5": {
+      "artist": "Pete El Conde Rodriguez",
+      "album": "Pete El Conde Rodriguez",
+      "cover": "assets/covers/flat_12995fa5.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:12:23Z"
+    },
+    "flat_1a58e3c7": {
+      "artist": "Cachao",
+      "album": "Cachao",
+      "cover": "assets/covers/flat_1a58e3c7.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:12:25Z"
+    },
+    "flat_82e2265f": {
+      "artist": "Jossie Esteban",
+      "album": "Jossie Esteban",
+      "cover": "assets/covers/flat_82e2265f.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:12:26Z"
+    },
+    "flat_04192f62": {
+      "artist": "Hansel Y Raul",
+      "album": "Hansel Y Raul",
+      "cover": "assets/covers/flat_04192f62.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:12:27Z"
+    },
+    "flat_c0040ac1": {
+      "artist": "Charlie Palmieri",
+      "album": "Charlie Palmieri",
+      "cover": "assets/covers/flat_c0040ac1.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:12:28Z"
+    },
+    "flat_1a08aba8": {
+      "artist": "Rubén Blades",
+      "album": "Rubén Blades",
+      "cover": "assets/covers/flat_1a08aba8.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:12:29Z"
+    },
+    "flat_bfcf5964": {
+      "artist": "Gloria Estefan",
+      "album": "Gloria Estefan",
+      "cover": "assets/covers/flat_bfcf5964.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:12:31Z"
+    },
+    "flat_9ba1873e": {
+      "artist": "El Gran Combo De Puerto Rico",
+      "album": "El Gran Combo De Puerto Rico",
+      "cover": "assets/covers/flat_9ba1873e.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:12:32Z"
+    },
+    "flat_69f6e293": {
+      "artist": "José Luis Rodríguez",
+      "album": "José Luis Rodríguez",
+      "cover": "assets/covers/flat_69f6e293.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:12:33Z"
+    },
+    "flat_557f2a85": {
+      "artist": "Héctor Lavoe",
+      "album": "Héctor Lavoe",
+      "cover": "assets/covers/flat_557f2a85.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:12:34Z"
+    },
+    "flat_8cd7e86a": {
+      "artist": "Beny Moré",
+      "album": "Beny Moré",
+      "cover": "assets/covers/flat_8cd7e86a.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:12:36Z"
+    },
+    "flat_65fd73d7": {
+      "artist": "Willy Chirino",
+      "album": "Willy Chirino",
+      "cover": "assets/covers/flat_65fd73d7.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:12:37Z"
+    },
+    "flat_c8385c6b": {
+      "artist": "Banda Blanca",
+      "album": "Banda Blanca",
+      "cover": "assets/covers/flat_c8385c6b.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:12:38Z"
     }
   },
   "lyrics": {
