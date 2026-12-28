@@ -16,12 +16,12 @@ account: open the link and it plays.
 ## Hybrid storage
 
 Light files (`.opus`, `.m4a`, `.mp3`) live in public GitHub Pages packs
-(`reapify-pack-1` â€¦ `reapify-pack-6`), mapped by `data/pack_urls.json`. They play
+(`reapify-pack-1` â€¦ `reapify-pack-7`), mapped by `data/pack_urls.json`. They play
 from `kryreaper.github.io` â€” no Google Drive API, no API key.
 
 Heavy FLACs stay on Google Drive with the local audio cache and retries.
 
-The first visit reads the bundled index `data/library.json` (1191 tracks) instead
+The first visit reads the bundled index `data/library.json` (1223 tracks) instead
 of crawling Drive, so opening the page makes no Google request at all.
 
 Rebuild the packs after adding music:
