@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_sync": "2026-12-28T13:12:39Z",
+  "last_sync": "2026-12-28T13:59:12Z",
   "albums": {
     "flat_0005a260": {
       "artist": "Irvin",
@@ -3996,6 +3996,209 @@
       "cover": "assets/covers/flat_c8385c6b.jpg",
       "source": "itunes",
       "updated_at": "2026-12-28T13:12:38Z"
+    },
+    "flat_e8ff19f4": {
+      "artist": "Frou Frou",
+      "album": "Frou Frou",
+      "cover": "assets/covers/flat_e8ff19f4.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:58:37Z"
+    },
+    "flat_f984fcbe": {
+      "artist": "Vanessa Carlton",
+      "album": "Vanessa Carlton",
+      "cover": "assets/covers/flat_f984fcbe.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:58:38Z"
+    },
+    "flat_dad52102": {
+      "artist": "DNCE",
+      "album": "DNCE",
+      "cover": "assets/covers/flat_dad52102.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:58:40Z"
+    },
+    "flat_4a4681fd": {
+      "artist": "Ariana Grande",
+      "album": "Ariana Grande",
+      "cover": "assets/covers/flat_4a4681fd.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:58:41Z"
+    },
+    "flat_dae7abbd": {
+      "artist": "Clean Bandit",
+      "album": "Clean Bandit",
+      "cover": "assets/covers/flat_dae7abbd.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:58:42Z"
+    },
+    "flat_b1652a78": {
+      "artist": "Zendaya",
+      "album": "Zendaya",
+      "cover": "assets/covers/flat_b1652a78.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:58:43Z"
+    },
+    "flat_01fa6697": {
+      "artist": "Becky G",
+      "album": "Becky G",
+      "cover": "assets/covers/flat_01fa6697.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:58:45Z"
+    },
+    "flat_3bb4a53c": {
+      "artist": "Austin Mahone",
+      "album": "Austin Mahone",
+      "cover": "assets/covers/flat_3bb4a53c.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:58:46Z"
+    },
+    "flat_dbfd1093": {
+      "artist": "Big Time Rush",
+      "album": "Big Time Rush",
+      "cover": "assets/covers/flat_dbfd1093.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:58:47Z"
+    },
+    "flat_b28db391": {
+      "artist": "Oasis",
+      "album": "Oasis",
+      "cover": "assets/covers/flat_b28db391.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:58:48Z"
+    },
+    "flat_5c31aa29": {
+      "artist": "Free Nationals",
+      "album": "Free Nationals",
+      "cover": "assets/covers/flat_5c31aa29.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:58:49Z"
+    },
+    "flat_4e33d313": {
+      "artist": "Mariah the Scientist",
+      "album": "Mariah the Scientist",
+      "cover": "assets/covers/flat_4e33d313.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:58:51Z"
+    },
+    "flat_2ab90373": {
+      "artist": "Teyana Taylor",
+      "album": "Teyana Taylor",
+      "cover": "assets/covers/flat_2ab90373.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:58:52Z"
+    },
+    "flat_84dd0d9f": {
+      "artist": "Jhené Aiko",
+      "album": "Jhené Aiko",
+      "cover": "assets/covers/flat_84dd0d9f.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:58:53Z"
+    },
+    "flat_fc7ec929": {
+      "artist": "Summer Walker",
+      "album": "Summer Walker",
+      "cover": "assets/covers/flat_fc7ec929.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:58:54Z"
+    },
+    "flat_6e498323": {
+      "artist": "Elmiene",
+      "album": "Elmiene",
+      "cover": "assets/covers/flat_6e498323.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:58:55Z"
+    },
+    "flat_5a5b9c66": {
+      "artist": "Kehlani",
+      "album": "Kehlani",
+      "cover": "assets/covers/flat_5a5b9c66.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:58:57Z"
+    },
+    "flat_44b92b05": {
+      "artist": "H.E.R",
+      "album": "H.E.R",
+      "cover": "assets/covers/flat_44b92b05.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:58:58Z"
+    },
+    "flat_5a7ef4b1": {
+      "artist": "H.E.R.",
+      "album": "H.E.R.",
+      "cover": "assets/covers/flat_5a7ef4b1.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:58:59Z"
+    },
+    "flat_6d8485df": {
+      "artist": "Coco Jones",
+      "album": "Coco Jones",
+      "cover": "assets/covers/flat_6d8485df.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:59:00Z"
+    },
+    "flat_6f13d075": {
+      "artist": "Victoria Monét",
+      "album": "Victoria Monét",
+      "cover": "assets/covers/flat_6f13d075.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:59:01Z"
+    },
+    "flat_f243420f": {
+      "artist": "Ella Mai",
+      "album": "Ella Mai",
+      "cover": "assets/covers/flat_f243420f.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:59:03Z"
+    },
+    "flat_893e049c": {
+      "artist": "Ashanti",
+      "album": "Ashanti",
+      "cover": "assets/covers/flat_893e049c.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:59:04Z"
+    },
+    "flat_f34e9561": {
+      "artist": "Lucky Daye",
+      "album": "Lucky Daye",
+      "cover": "assets/covers/flat_f34e9561.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:59:05Z"
+    },
+    "flat_03337e94": {
+      "artist": "The Internet",
+      "album": "The Internet",
+      "cover": "assets/covers/flat_03337e94.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:59:06Z"
+    },
+    "flat_a35d45c8": {
+      "artist": "Ebubé",
+      "album": "Ebubé",
+      "cover": "assets/covers/flat_a35d45c8.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:59:08Z"
+    },
+    "flat_c2153202": {
+      "artist": "Alex Isley",
+      "album": "Alex Isley",
+      "cover": "assets/covers/flat_c2153202.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:59:09Z"
+    },
+    "flat_eebed520": {
+      "artist": "Bobby V",
+      "album": "Bobby V",
+      "cover": "assets/covers/flat_eebed520.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:59:10Z"
+    },
+    "flat_be4139ad": {
+      "artist": "OSA",
+      "album": "OSA",
+      "cover": "assets/covers/flat_be4139ad.jpg",
+      "source": "itunes",
+      "updated_at": "2026-12-28T13:59:11Z"
     }
   },
   "lyrics": {
