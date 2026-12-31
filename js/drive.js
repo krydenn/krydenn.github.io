@@ -383,6 +383,8 @@ class DriveClient {
     this._folderCache = new Map();
     /** @type {any} */
     this._meta = null;
+    /** @type {any} */
+    this._nativeOverlay = undefined;
     /** @type {{ tracks: Map<string, any>, albums: Map<string, any>, artists: Map<string, any>, videos: Map<string, any>, categories: Map<string, any> }} */
     this._index = {
       tracks: new Map(),
@@ -680,6 +682,110 @@ class DriveClient {
   /* ---------------------------------------------------------------------- */
 
   /**
+   * Optional changes published by the k.edgerunner Reapify module:
+   * uploads, edits, covers and lyrics. Kept separate from the Drive-derived
+   * library so a later Sync Drive never loses them.
+   */
+  async loadNativeOverlay(force = false) {
+    if (this._nativeOverlay !== undefined && !force) return this._nativeOverlay;
+    try {
+      const response = await fetch(`./data/native_overlay.json?t=${Date.now()}`, {
+        cache: 'no-store',
+      });
+      if (!response.ok) {
+        this._nativeOverlay = null;
+        return null;
+      }
+      const json = await response.json();
+      this._nativeOverlay = json && typeof json === 'object' ? json : null;
+    } catch {
+      this._nativeOverlay = null;
+    }
+    return this._nativeOverlay;
+  }
+
+  /** Merge the native overlay into a fresh copy of a library. */
+  applyNativeOverlay(library) {
+    const overlay = this._nativeOverlay;
+    if (!overlay || !library || !library.music) return library;
+
+    const trackMap = new Map((library.music.tracks || []).map((t) => [t.id, { ...t }]));
+    for (const id of overlay.removedTracks || []) trackMap.delete(id);
+    for (const track of overlay.tracks || []) {
+      if (track && track.id) trackMap.set(track.id, { ...track });
+    }
+
+    const albumMap = new Map(
+      (library.music.albums || []).map((a) => [
+        a.id,
+        { ...a, trackIds: Array.isArray(a.trackIds) ? [...a.trackIds] : [] },
+      ])
+    );
+    for (const id of overlay.removedAlbums || []) albumMap.delete(id);
+    for (const album of overlay.albums || []) {
+      if (!album || !album.id) continue;
+      albumMap.set(album.id, {
+        ...album,
+        trackIds: Array.isArray(album.trackIds) ? [...album.trackIds] : [],
+      });
+    }
+    const albums = Array.from(albumMap.values())
+      .map((album) => ({
+        ...album,
+        trackIds: album.trackIds.filter((id) => trackMap.has(id)),
+      }))
+      .filter((album) => album.trackIds.length > 0);
+
+    const playlistMap = new Map(
+      (library.music.playlists || []).map((p) => [
+        p.id,
+        { ...p, trackIds: Array.isArray(p.trackIds) ? [...p.trackIds] : [] },
+      ])
+    );
+    for (const id of overlay.removedPlaylists || []) playlistMap.delete(id);
+    for (const playlist of overlay.playlists || []) {
+      if (!playlist || !playlist.id) continue;
+      playlistMap.set(playlist.id, {
+        ...playlist,
+        trackIds: Array.isArray(playlist.trackIds) ? [...playlist.trackIds] : [],
+      });
+    }
+    const playlists = Array.from(playlistMap.values())
+      .map((playlist) => ({
+        ...playlist,
+        trackIds: playlist.trackIds.filter((id) => trackMap.has(id)),
+      }))
+      .filter((playlist) => playlist.trackIds.length > 0);
+
+    return {
+      ...library,
+      music: {
+        ...library.music,
+        tracks: Array.from(trackMap.values()),
+        albums,
+        playlists,
+      },
+    };
+  }
+
+  async _applyNativeMeta(meta, force = false) {
+    const overlay = await this.loadNativeOverlay(force);
+    if (!overlay || !overlay.meta) return meta;
+    for (const [id, entry] of Object.entries(overlay.meta.albums || {})) {
+      meta.albums[id] = { ...(meta.albums[id] || {}), ...(entry || {}) };
+    }
+    for (const [id, entry] of Object.entries(overlay.meta.lyrics || {})) {
+      meta.lyrics[id] = entry;
+    }
+    for (const id of overlay.meta.removedLyrics || overlay.removedLyrics || []) {
+      delete meta.lyrics[id];
+    }
+    return meta;
+  }
+
+  /* ---------------------------------------------------------------------- */
+
+  /**
    * Load the index: cache first, then network when forced or absent.
    * @param {{ force?: boolean, onProgress?: (p: object) => void, sources?: string[] }} [options]
    */
@@ -691,9 +797,11 @@ class DriveClient {
     if (!options.force) {
       const cached = this.readCache(sources);
       if (cached) {
-        this._library = cached;
-        this._finalize(cached);
-        return { library: cached, fromCache: true };
+        await this.loadNativeOverlay(false);
+        const merged = this.applyNativeOverlay(cached);
+        this._library = merged;
+        this._finalize(merged);
+        return { library: merged, fromCache: true };
       }
     }
 
@@ -702,13 +810,17 @@ class DriveClient {
     if (!options.force) {
       const bundled = await this.loadBundledIndex();
       if (bundled) {
-        this._library = bundled;
-        this._finalize(bundled);
-        return { library: bundled, fromStatic: true };
+        await this.loadNativeOverlay(Boolean(options.force));
+        const merged = this.applyNativeOverlay(bundled);
+        this._library = merged;
+        this._finalize(merged);
+        return { library: merged, fromStatic: true };
       }
     }
 
-    const library = await this.crawl({ onProgress: options.onProgress, sources });
+    const crawled = await this.crawl({ onProgress: options.onProgress, sources });
+    await this.loadNativeOverlay(Boolean(options.force));
+    const library = this.applyNativeOverlay(crawled);
     this._library = library;
     this._finalize(library);
     this.writeCache(library);
@@ -1537,8 +1649,8 @@ class DriveClient {
         cache: options.force ? 'reload' : 'no-cache',
       });
       if (!response.ok) {
-        this._meta = empty;
-        return empty;
+        this._meta = await this._applyNativeMeta(empty, Boolean(options.force));
+        return this._meta;
       }
       const json = await response.json();
       this._meta = {
@@ -1547,9 +1659,10 @@ class DriveClient {
         lyrics: json.lyrics && typeof json.lyrics === 'object' ? json.lyrics : {},
         last_sync: json.last_sync || null,
       };
+      this._meta = await this._applyNativeMeta(this._meta, Boolean(options.force));
     } catch (err) {
       console.warn('[drive] catalog_meta.json unavailable', err);
-      this._meta = empty;
+      this._meta = await this._applyNativeMeta(empty, Boolean(options.force));
     }
     return this._meta;
   }

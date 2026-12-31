@@ -6,8 +6,8 @@
  * play. No lock screen, no hub, no video module.
  */
 
-import { drive, DRIVE_API_KEY } from './drive.js?v=20261201m';
-import { reapify } from './reapify.js?v=20261201m';
+import { drive, DRIVE_API_KEY } from './drive.js?v=20261231a';
+import { reapify } from './reapify.js?v=20261231a';
 
 const REAPIFY_ROOT_FOLDER_ID = '1rRAIhZZiqPc_f1TcbIQ-R11tDl0RRV2L';
 
