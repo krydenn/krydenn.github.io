@@ -1,4 +1,4 @@
-﻿# Reapify
+# Reapify
 
 A self-hosted music player for a Google Drive library. No lock screen, no
 account: open the link and it plays.
@@ -59,3 +59,18 @@ Google host, so the browser never visits github.io.
 `mirror-shell.html` (built by `scripts/build_mirror_shell.py`) is the same page
 for any other static host you control: it loads every asset, the index and the
 packs from `cdn.jsdelivr.net`.
+
+## Native k.edgerunner overlay
+
+The **Reapify** module in k.edgerunner uploads songs and edits the library without
+requiring a Google upload credential. The web player loads
+`data/native_overlay.json` after the bundled index or a Drive sync and merges new
+and edited tracks, albums, playlists, covers and lyrics. Fresh Drive syncs and
+cached pages also receive the overlay, so native uploads and edits are not lost.
+Audio uploaded from the module is AAC stored in the public
+`krydenn/reapify-uploads` repository and mapped in `data/pack_urls.json`.
+
+The module keeps original files and its private settings under
+`%APPDATA%\KRYREAPER\reapify`. Browser-only likes and browser-created playlists
+remain local to the web player; likes, playlists and edits made in the native
+module are stored locally and published changes go through the overlay.
